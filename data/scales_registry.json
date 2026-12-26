@@ -1,0 +1,490 @@
+{
+  "schema_version": "1.0.0",
+  "platform": "https://chitgma.org",
+  "institution": "Department of Medical Physics and Digital Medicine, Chita State Medical Academy",
+  "license": "CC-BY-4.0 (metadata & scoring specifications only; original clinical scales remain governed by their primary authors' licenses)",
+  "scale_count": 11,
+  "scales": [
+    {
+      "id": "apais",
+      "title_en": "APAIS - Amsterdam Preoperative Anxiety and Information Scale",
+      "title_ru": "APAIS — Амстердамская шкала предоперационной тревоги и потребности в информации",
+      "license": "open_academic",
+      "doi": "10.1097/00000539-199603000-00002",
+      "doi_url": "https://doi.org/10.1097/00000539-199603000-00002",
+      "primary_citation": "Moerman N, van Dam FS, Muller MJ, Oosting H. The Amsterdam Preoperative Anxiety and Information Scale (APAIS). Anesth Analg. 1996;82(3):445-451.",
+      "item_count": 6,
+      "subscales": [
+        "anxiety",
+        "information"
+      ],
+      "scoring_bands": [
+        {
+          "min": 6,
+          "max": 12,
+          "severity": "",
+          "label_en": "Low anxiety and information need",
+          "label_ru": "Низкая тревога и потребность в информации"
+        },
+        {
+          "min": 13,
+          "max": 18,
+          "severity": "",
+          "label_en": "Moderate anxiety and information need",
+          "label_ru": "Умеренная тревога и потребность в информации"
+        },
+        {
+          "min": 19,
+          "max": 24,
+          "severity": "",
+          "label_en": "High anxiety and information need",
+          "label_ru": "Высокая тревога и потребность в информации"
+        },
+        {
+          "min": 25,
+          "max": 30,
+          "severity": "",
+          "label_en": "Very high anxiety and information need",
+          "label_ru": "Очень высокая тревога и потребность в информации"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/apais",
+        "ru_reference": "https://chitgma.org/scales/apais",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=apais&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=apais&lang=ru"
+      }
+    },
+    {
+      "id": "bctq",
+      "title_en": "BCTQ - Boston Carpal Tunnel Questionnaire",
+      "title_ru": "BCTQ — Бостонский опросник запястного канала",
+      "license": "open_academic",
+      "doi": "10.2106/00004623-199311000-00002",
+      "doi_url": "https://doi.org/10.2106/00004623-199311000-00002",
+      "primary_citation": "Levine DW, Simmons BP, Koris MJ, et al. A self-administered questionnaire for the assessment of severity of symptoms and functional status in carpal tunnel syndrome. J Bone Joint Surg Am. 1993;75(11):1585-1592.",
+      "item_count": 19,
+      "subscales": [
+        "fss",
+        "sss"
+      ],
+      "scoring_bands": [
+        {
+          "min": 1.0,
+          "max": 1.99,
+          "severity": "",
+          "label_en": "Mild symptoms and functional impairment",
+          "label_ru": "Лёгкие симптомы и нарушения функции"
+        },
+        {
+          "min": 2.0,
+          "max": 2.99,
+          "severity": "",
+          "label_en": "Moderate symptoms and functional impairment",
+          "label_ru": "Умеренные симптомы и нарушения функции"
+        },
+        {
+          "min": 3.0,
+          "max": 3.99,
+          "severity": "",
+          "label_en": "Severe symptoms and functional impairment",
+          "label_ru": "Выраженные симптомы и нарушения функции"
+        },
+        {
+          "min": 4.0,
+          "max": 5.0,
+          "severity": "",
+          "label_en": "Very severe symptoms and functional impairment",
+          "label_ru": "Очень выраженные симптомы и нарушения функции"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/bctq",
+        "ru_reference": "https://chitgma.org/scales/bctq",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=bctq&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=bctq&lang=ru"
+      }
+    },
+    {
+      "id": "dasi",
+      "title_en": "DASI - Duke Activity Status Index",
+      "title_ru": "DASI — Дьюкский индекс активности",
+      "license": "open_academic",
+      "doi": "10.1016/0002-9149(89)90496-7",
+      "doi_url": "https://doi.org/10.1016/0002-9149(89)90496-7",
+      "primary_citation": "Hlatky MA, Boineau RE, Higginbotham MB, et al. A brief self-administered questionnaire to determine functional capacity (the Duke Activity Status Index). Am J Cardiol. 1989;64(10):651-654.",
+      "item_count": 12,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 33.99,
+          "severity": "",
+          "label_en": "Low functional reserve",
+          "label_ru": "Низкий функциональный резерв"
+        },
+        {
+          "min": 34,
+          "max": 58.2,
+          "severity": "",
+          "label_en": "Adequate functional reserve",
+          "label_ru": "Достаточный функциональный резерв"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/dasi",
+        "ru_reference": "https://chitgma.org/scales/dasi",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=dasi&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=dasi&lang=ru"
+      }
+    },
+    {
+      "id": "dn4",
+      "title_en": "DN4 - Neuropathic Pain Questionnaire (patient part)",
+      "title_ru": "DN4 — опросник невропатической боли (пациентская часть)",
+      "license": "open_academic",
+      "doi": "10.1016/j.pain.2004.12.010",
+      "doi_url": "https://doi.org/10.1016/j.pain.2004.12.010",
+      "primary_citation": "Bouhassira D, Attal N, Alchaar H, et al. Comparison of pain syndromes associated with nervous or somatic lesions and development of a new neuropathic pain diagnostic questionnaire (DN4). Pain. 2005;114(1-2):29-36.",
+      "item_count": 7,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 2,
+          "severity": "",
+          "label_en": "Neuropathic component unlikely",
+          "label_ru": "Невропатический компонент маловероятен"
+        },
+        {
+          "min": 3,
+          "max": 7,
+          "severity": "",
+          "label_en": "Possible neuropathic pain component",
+          "label_ru": "Возможен невропатический компонент боли"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/dn4",
+        "ru_reference": "https://chitgma.org/scales/dn4",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=dn4&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=dn4&lang=ru"
+      }
+    },
+    {
+      "id": "epds",
+      "title_en": "EPDS - Edinburgh Postnatal Depression Scale",
+      "title_ru": "EPDS — Эдинбургская шкала послеродовой депрессии",
+      "license": "open_academic",
+      "doi": "10.1192/bjp.150.6.782",
+      "doi_url": "https://doi.org/10.1192/bjp.150.6.782",
+      "primary_citation": "Cox JL, Holden JM, Sagovsky R. Detection of postnatal depression. Development of the 10-item Edinburgh Postnatal Depression Scale. Br J Psychiatry. 1987;150:782-786.",
+      "item_count": 10,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 9,
+          "severity": "",
+          "label_en": "No or minimal signs",
+          "label_ru": "Нет или минимальные признаки"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "severity": "",
+          "label_en": "Possible postnatal depression",
+          "label_ru": "Возможная послеродовая депрессия"
+        },
+        {
+          "min": 13,
+          "max": 30,
+          "severity": "",
+          "label_en": "Probable postnatal depression",
+          "label_ru": "Вероятная послеродовая депрессия"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/epds",
+        "ru_reference": "https://chitgma.org/scales/epds",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=epds&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=epds&lang=ru"
+      }
+    },
+    {
+      "id": "findrisc",
+      "title_en": "FINDRISC - Finnish Diabetes Risk Score",
+      "title_ru": "FINDRISC — финская шкала оценки риска диабета 2 типа",
+      "license": "open_academic",
+      "doi": "10.2337/diacare.26.3.725",
+      "doi_url": "https://doi.org/10.2337/diacare.26.3.725",
+      "primary_citation": "Lindström J, Tuomilehto J. The diabetes risk score: a practical tool to predict type 2 diabetes risk. Diabetes Care. 2003;26(3):725-731.",
+      "item_count": 8,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 6,
+          "severity": "",
+          "label_en": "Low risk",
+          "label_ru": "Низкий риск"
+        },
+        {
+          "min": 7,
+          "max": 11,
+          "severity": "",
+          "label_en": "Slightly elevated risk",
+          "label_ru": "Несколько повышенный риск"
+        },
+        {
+          "min": 12,
+          "max": 14,
+          "severity": "",
+          "label_en": "Moderate risk",
+          "label_ru": "Умеренный риск"
+        },
+        {
+          "min": 15,
+          "max": 20,
+          "severity": "",
+          "label_en": "High risk",
+          "label_ru": "Высокий риск"
+        },
+        {
+          "min": 21,
+          "max": 26,
+          "severity": "",
+          "label_en": "Very high risk",
+          "label_ru": "Очень высокий риск"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/findrisc",
+        "ru_reference": "https://chitgma.org/scales/findrisc",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=findrisc&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=findrisc&lang=ru"
+      }
+    },
+    {
+      "id": "ipss",
+      "title_en": "IPSS — International Prostate Symptom Score",
+      "title_ru": "IPSS — международный индекс симптомов простаты",
+      "license": "public_domain",
+      "doi": "10.1016/S0022-5347(17)36966-5",
+      "doi_url": "https://doi.org/10.1016/S0022-5347(17)36966-5",
+      "primary_citation": "Barry MJ, Fowler FJ Jr, O'Leary MP, et al. The American Urological Association symptom index for benign prostatic hyperplasia. J Urol. 1992;148(5):1549-1557.",
+      "item_count": 8,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 7,
+          "severity": "",
+          "label_en": "Mild symptoms",
+          "label_ru": "Лёгкая симптоматика"
+        },
+        {
+          "min": 8,
+          "max": 19,
+          "severity": "",
+          "label_en": "Moderate symptoms",
+          "label_ru": "Умеренная симптоматика"
+        },
+        {
+          "min": 20,
+          "max": 35,
+          "severity": "",
+          "label_en": "Severe symptoms",
+          "label_ru": "Выраженная симптоматика"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/ipss",
+        "ru_reference": "https://chitgma.org/scales/ipss",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=ipss&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=ipss&lang=ru"
+      }
+    },
+    {
+      "id": "nose",
+      "title_en": "NOSE - Nasal Obstruction Symptom Evaluation",
+      "title_ru": "NOSE — шкала оценки носовой обструкции",
+      "license": "open_academic",
+      "doi": "10.1016/j.otohns.2003.09.016",
+      "doi_url": "https://doi.org/10.1016/j.otohns.2003.09.016",
+      "primary_citation": "Stewart MG, Witsell DL, Smith TL, Weaver EM, Yueh B, Hannley MT. Development and validation of the Nasal Obstruction Symptom Evaluation (NOSE) scale. Otolaryngol Head Neck Surg. 2004;130(2):157-163.",
+      "item_count": 5,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 25,
+          "severity": "",
+          "label_en": "Mild nasal obstruction",
+          "label_ru": "Лёгкая назальная обструкция"
+        },
+        {
+          "min": 26,
+          "max": 50,
+          "severity": "",
+          "label_en": "Moderate nasal obstruction",
+          "label_ru": "Умеренная назальная обструкция"
+        },
+        {
+          "min": 51,
+          "max": 75,
+          "severity": "",
+          "label_en": "Severe nasal obstruction",
+          "label_ru": "Выраженная назальная обструкция"
+        },
+        {
+          "min": 76,
+          "max": 100,
+          "severity": "",
+          "label_en": "Extreme nasal obstruction",
+          "label_ru": "Крайне выраженная назальная обструкция"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/nose",
+        "ru_reference": "https://chitgma.org/scales/nose",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=nose&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=nose&lang=ru"
+      }
+    },
+    {
+      "id": "peg3",
+      "title_en": "PEG-3 — Pain and Interference",
+      "title_ru": "PEG-3 — боль и её влияние",
+      "license": "public_domain",
+      "doi": "10.1007/s11606-009-0981-1",
+      "doi_url": "https://doi.org/10.1007/s11606-009-0981-1",
+      "primary_citation": "Krebs EE, Lorenz KA, Bair MJ, et al. Development and initial validation of the PEG, a three-item scale assessing pain intensity and interference. J Gen Intern Med. 2009;24(6):733-738.",
+      "item_count": 3,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 3.49,
+          "severity": "",
+          "label_en": "Mild pain and interference",
+          "label_ru": "Слабая боль и влияние"
+        },
+        {
+          "min": 3.5,
+          "max": 6.49,
+          "severity": "",
+          "label_en": "Moderate pain and interference",
+          "label_ru": "Умеренная боль и влияние"
+        },
+        {
+          "min": 6.5,
+          "max": 10,
+          "severity": "",
+          "label_en": "Severe pain and interference",
+          "label_ru": "Выраженная боль и влияние"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/peg3",
+        "ru_reference": "https://chitgma.org/scales/peg3",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=peg3&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=peg3&lang=ru"
+      }
+    },
+    {
+      "id": "qor15",
+      "title_en": "QoR-15 - Quality of Recovery-15",
+      "title_ru": "QoR-15 — шкала качества восстановления после операции",
+      "license": "open_academic",
+      "doi": "10.1097/ALN.0b013e318289b84b",
+      "doi_url": "https://doi.org/10.1097/ALN.0b013e318289b84b",
+      "primary_citation": "Stark PA, Myles PS, Burke JA. Development and psychometric evaluation of a postoperative quality of recovery score: the QoR-15. Anesthesiology. 2013;118(6):1332-1340.",
+      "item_count": 15,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 89,
+          "severity": "",
+          "label_en": "Poor quality of recovery",
+          "label_ru": "Низкое качество восстановления"
+        },
+        {
+          "min": 90,
+          "max": 121,
+          "severity": "",
+          "label_en": "Moderate quality of recovery",
+          "label_ru": "Умеренное качество восстановления"
+        },
+        {
+          "min": 122,
+          "max": 135,
+          "severity": "",
+          "label_en": "Good quality of recovery",
+          "label_ru": "Хорошее качество восстановления"
+        },
+        {
+          "min": 136,
+          "max": 150,
+          "severity": "",
+          "label_en": "Excellent quality of recovery",
+          "label_ru": "Отличное качество восстановления"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/qor15",
+        "ru_reference": "https://chitgma.org/scales/qor15",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=qor15&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=qor15&lang=ru"
+      }
+    },
+    {
+      "id": "who5",
+      "title_en": "WHO-5 — Well-Being Index",
+      "title_ru": "WHO-5 — индекс психологического благополучия",
+      "license": "public_domain",
+      "doi": "10.1159/000376585",
+      "doi_url": "https://doi.org/10.1159/000376585",
+      "primary_citation": "Topp CW, Ostergaard SD, Sondergaard S, Bech P. The WHO-5 Well-Being Index: a systematic review of the literature. Psychother Psychosom. 2015;84(3):167-176. Questionnaire: WHO Regional Office for Europe, 1998.",
+      "item_count": 5,
+      "subscales": [],
+      "scoring_bands": [
+        {
+          "min": 0,
+          "max": 28,
+          "severity": "",
+          "label_en": "Severely reduced well-being",
+          "label_ru": "Выраженное снижение благополучия"
+        },
+        {
+          "min": 29,
+          "max": 50,
+          "severity": "",
+          "label_en": "Reduced well-being",
+          "label_ru": "Сниженное благополучие"
+        },
+        {
+          "min": 51,
+          "max": 72,
+          "severity": "",
+          "label_en": "Moderate well-being",
+          "label_ru": "Умеренное благополучие"
+        },
+        {
+          "min": 73,
+          "max": 100,
+          "severity": "",
+          "label_en": "Good well-being",
+          "label_ru": "Хорошее благополучие"
+        }
+      ],
+      "live_urls": {
+        "en_reference": "https://chitgma.org/en/scales/who5",
+        "ru_reference": "https://chitgma.org/scales/who5",
+        "en_anonymous_launch": "https://chitgma.org/?start=guest&cube=who5&lang=en",
+        "ru_anonymous_launch": "https://chitgma.org/?start=guest&cube=who5&lang=ru"
+      }
+    }
+  ]
+}

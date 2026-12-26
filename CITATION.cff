@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this open clinical scales registry, pathway specification, or Zero-PII assessment methodology, please cite it as below."
+title: "ChSMA Open Clinical Scales Registry and Zero-PII Digital Assessment Specification"
+version: "1.0.0"
+date-released: "2026-12-27"
+type: dataset
+url: "https://chitgma.org"
+license: CC-BY-4.0
+abstract: >-
+  Open-science bibliographic registry of 58 PubMed/Crossref-verified clinical screening scales,
+  11 DOI-verified specialty scale reference specifications, 10 multi-specialty clinical pathways
+  with ICD-10/ICD-11 mappings, 85 clinical guideline references across 5 jurisdictions
+  (RU, EU, UK, DE, US), and the Zero-PII / BYO-AI assessment methodology behind https://chitgma.org.
+keywords:
+  - clinical-scales
+  - patient-reported-outcomes
+  - digital-medicine
+  - neurology
+  - migraine
+  - zero-pii
+  - open-science
+  - icd-11
+  - medical-informatics
+authors:
+  - name: "Department of Medical Physics and Digital Medicine, Chita State Medical Academy"
+    website: "https://chitgma.org/en/about"
+    country: RU
+  # Optional: uncomment and add individual researcher(s) before tagging v1.0.0 for Zenodo DOI
+  # - family-names: "YOUR_LAST_NAME"
+  #   given-names: "YOUR_FIRST_NAME"
+  #   affiliation: "Department of Medical Physics and Digital Medicine, Chita State Medical Academy"
+  #   orcid: "https://orcid.org/0000-0000-0000-0000"
+identifiers:
+  - type: url
+    value: "https://chitgma.org/en/catalog"
+    description: "Live clinical assessment catalog on chitgma.org"
+  - type: url
+    value: "https://chitgma.org/llms.txt"
+    description: "Zero-PII machine-readable platform directory"

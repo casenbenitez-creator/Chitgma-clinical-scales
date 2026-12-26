@@ -1,0 +1,48 @@
+{
+  "title": "ChSMA Open Clinical Scales Registry and Zero-PII Digital Assessment Specification",
+  "upload_type": "dataset",
+  "description": "Open-science bibliographic registry of 58 PubMed/Crossref-verified clinical screening scales, 11 DOI-verified specialty scale scoring specifications, 10 multi-specialty clinical pathways with ICD-10/ICD-11 codes, 85 clinical guideline references across 5 jurisdictions (RU, EU, UK, DE, US), and the Zero-PII / BYO-AI digital assessment methodology supporting the free non-commercial academic platform https://chitgma.org.",
+  "creators": [
+    {
+      "name": "Department of Medical Physics and Digital Medicine, Chita State Medical Academy",
+      "affiliation": "Chita State Medical Academy (ChSMA), Chita, Russia"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "clinical scales",
+    "patient-reported outcome measures",
+    "PROMs",
+    "digital medicine",
+    "neurology",
+    "migraine",
+    "Zero-PII",
+    "open science",
+    "ICD-10",
+    "ICD-11",
+    "medical informatics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://chitgma.org/",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://chitgma.org/en/catalog",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://chitgma.org/llms.txt",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Contains bibliographic metadata, verified DOIs/PMIDs, scoring bands, cutoffs, and ICD-10/11 pathway mappings only. Original third-party clinical scales remain governed by their primary authors' licenses. No patient data or PII are included."
+}

@@ -1,0 +1,1888 @@
+{
+  "schema_version": "1.0.0",
+  "platform": "https://chitgma.org",
+  "pathway_count": 10,
+  "diary_track_count": 7,
+  "guideline_count": 85,
+  "guideline_jurisdictions": [
+    "RU",
+    "EU",
+    "UK",
+    "DE",
+    "US"
+  ],
+  "pathways": [
+    {
+      "case_id": "carpal_tunnel",
+      "title_en": "Carpal tunnel syndrome — neuro-orthopaedic pathway",
+      "title_ru": "Синдром запястного канала — невролого-ортопедический маршрут",
+      "primary_specialty": "neurology",
+      "additional_specialties": [
+        "traumatology_ortho",
+        "surgery"
+      ],
+      "icd10": [
+        "G56.0"
+      ],
+      "icd11": [
+        "8C10.0"
+      ],
+      "base_scales": [
+        "peg3",
+        "dn4",
+        "bctq"
+      ],
+      "default_diaries": [
+        "pain"
+      ]
+    },
+    {
+      "case_id": "chronic_prostatitis",
+      "title_en": "Chronic prostatitis and LUTS — urology pathway",
+      "title_ru": "Хронический простатит и СНМП — урологический маршрут",
+      "primary_specialty": "urology",
+      "additional_specialties": [
+        "therapy"
+      ],
+      "icd10": [
+        "N41.1",
+        "N40"
+      ],
+      "icd11": [
+        "GA91"
+      ],
+      "base_scales": [
+        "ipss",
+        "peg3"
+      ],
+      "default_diaries": [
+        "voiding"
+      ]
+    },
+    {
+      "case_id": "hypertension",
+      "title_en": "Arterial hypertension — internal medicine pathway",
+      "title_ru": "Артериальная гипертензия — терапевтический маршрут",
+      "primary_specialty": "therapy",
+      "additional_specialties": [
+        "gp",
+        "neurology"
+      ],
+      "icd10": [
+        "I10",
+        "I11"
+      ],
+      "icd11": [
+        "BA00"
+      ],
+      "base_scales": [
+        "who5"
+      ],
+      "default_diaries": [
+        "bp",
+        "sleep"
+      ]
+    },
+    {
+      "case_id": "inguinal_hernia",
+      "title_en": "Inguinal hernia — perioperative surgical pathway",
+      "title_ru": "Паховая грыжа — периоперационный хирургический маршрут",
+      "primary_specialty": "surgery",
+      "additional_specialties": [
+        "gp"
+      ],
+      "icd10": [
+        "K40"
+      ],
+      "icd11": [
+        "DD51"
+      ],
+      "base_scales": [
+        "peg3"
+      ],
+      "default_diaries": [
+        "postop"
+      ]
+    },
+    {
+      "case_id": "insomnia_chronic",
+      "title_en": "Chronic insomnia — sleep medicine pathway",
+      "title_ru": "Хроническая бессонница — сомнологический маршрут",
+      "primary_specialty": "somnology",
+      "additional_specialties": [
+        "neurology",
+        "psychiatry_psychology",
+        "therapy"
+      ],
+      "icd10": [
+        "G47.0",
+        "F51.0"
+      ],
+      "icd11": [
+        "7A00"
+      ],
+      "base_scales": [
+        "ais8_rem",
+        "sleep_chrono"
+      ],
+      "default_diaries": [
+        "sleep",
+        "mood_digital"
+      ]
+    },
+    {
+      "case_id": "migraine",
+      "title_en": "Migraine — base encounter pathway",
+      "title_ru": "Мигрень — базовый маршрут приёма",
+      "primary_specialty": "neurology",
+      "additional_specialties": [
+        "therapy",
+        "gp"
+      ],
+      "icd10": [
+        "G43.0",
+        "G43.1",
+        "G43.9"
+      ],
+      "icd11": [
+        "8A80"
+      ],
+      "base_scales": [
+        "red_flags_snnoop10",
+        "midas"
+      ],
+      "default_diaries": [
+        "pain",
+        "sleep"
+      ]
+    },
+    {
+      "case_id": "phlebectomy",
+      "title_en": "Phlebectomy — perioperative pathway",
+      "title_ru": "Флебэктомия — периоперационный маршрут",
+      "primary_specialty": "surgery_vascular",
+      "additional_specialties": [
+        "surgery"
+      ],
+      "icd10": [
+        "I83.9"
+      ],
+      "icd11": [
+        "BD74"
+      ],
+      "base_scales": [
+        "peg3"
+      ],
+      "default_diaries": [
+        "postop"
+      ]
+    },
+    {
+      "case_id": "postpartum_recovery",
+      "title_en": "Postpartum recovery — obstetric and psychological pathway",
+      "title_ru": "Послеродовое восстановление — акушерско-психологический маршрут",
+      "primary_specialty": "obgyn",
+      "additional_specialties": [
+        "psychiatry_psychology",
+        "neurology"
+      ],
+      "icd10": [
+        "O90",
+        "F53.0"
+      ],
+      "icd11": [
+        "JB44"
+      ],
+      "base_scales": [
+        "epds",
+        "who5"
+      ],
+      "default_diaries": [
+        "sleep",
+        "mood_digital"
+      ]
+    },
+    {
+      "case_id": "prediabetes_metabolic",
+      "title_en": "Prediabetes and metabolic disorders — internal medicine pathway",
+      "title_ru": "Предиабет и метаболические нарушения — терапевтический маршрут",
+      "primary_specialty": "therapy",
+      "additional_specialties": [
+        "gp"
+      ],
+      "icd10": [
+        "R73.0",
+        "E66"
+      ],
+      "icd11": [
+        "5A40"
+      ],
+      "base_scales": [
+        "findrisc",
+        "who5"
+      ],
+      "default_diaries": [
+        "nutrition",
+        "bp"
+      ]
+    },
+    {
+      "case_id": "septoplasty",
+      "title_en": "Septoplasty — ENT perioperative pathway",
+      "title_ru": "Септопластика — оториноларингологический периоперационный маршрут",
+      "primary_specialty": "ent",
+      "additional_specialties": [
+        "surgery"
+      ],
+      "icd10": [
+        "J34.2"
+      ],
+      "icd11": [
+        "CA0D"
+      ],
+      "base_scales": [
+        "nose"
+      ],
+      "default_diaries": [
+        "postop",
+        "sleep"
+      ]
+    }
+  ],
+  "diaries": [
+    {
+      "id": "bp",
+      "title_en": "Blood Pressure & Cardiovascular Log",
+      "title_ru": "Дневник артериального давления",
+      "license": "in_house",
+      "source": "Task 032 W12A-2 clinical diary spec: ESC/ESH home blood-pressure monitoring (categories <120/80, 120-139, 140-159, >=160; symptoms; therapy adherence)",
+      "case_tags": [
+        "insomnia_chronic"
+      ]
+    },
+    {
+      "id": "mood_digital",
+      "title_en": "Mood, Stress & Digital/AI Ergonomics Log",
+      "title_ru": "Настроение, стресс и экран/ИИ",
+      "license": "in_house",
+      "source": "MD-Web/content/diaries_canon.json (track 'mood_digital', canon schema 1.2) — migrated to mr_core, Task 032 W12A-2",
+      "case_tags": [
+        "insomnia_chronic",
+        "postpartum_recovery"
+      ]
+    },
+    {
+      "id": "nutrition",
+      "title_en": "Nutrition, Caffeine & Trigger Log",
+      "title_ru": "Питание, кофеин и триггеры",
+      "license": "in_house",
+      "source": "MD-Web/content/diaries_canon.json (track 'nutrition', canon schema 1.2) — migrated to mr_core, Task 032 W12A-2",
+      "case_tags": []
+    },
+    {
+      "id": "pain",
+      "title_en": "Headache, Pain & Aura Diary (ICHD-3 / IHS)",
+      "title_ru": "Боль и аура (IHS)",
+      "license": "in_house",
+      "source": "MD-Web/content/diaries_canon.json (track 'pain', canon schema 1.2) — migrated to mr_core, Task 032 W12A-2",
+      "case_tags": [
+        "migraine",
+        "carpal_tunnel"
+      ]
+    },
+    {
+      "id": "postop",
+      "title_en": "Postoperative Recovery Diary",
+      "title_ru": "Послеоперационный дневник",
+      "license": "in_house",
+      "source": "Task 032 W12A-2 clinical diary spec: postoperative wound surveillance, red flags (temperature >= 37.8 C, wound change), medication and mobility",
+      "case_tags": [
+        "phlebectomy"
+      ]
+    },
+    {
+      "id": "sleep",
+      "title_en": "Sleep & Circadian Rhythm Diary",
+      "title_ru": "Сон и циркадность",
+      "license": "in_house",
+      "source": "MD-Web/content/diaries_canon.json (track 'sleep', canon schema 1.2) — migrated to mr_core, Task 032 W12A-2",
+      "case_tags": [
+        "insomnia_chronic",
+        "postpartum_recovery",
+        "migraine"
+      ]
+    },
+    {
+      "id": "voiding",
+      "title_en": "Bladder / Voiding Diary (LUTS)",
+      "title_ru": "Мочевой дневник",
+      "license": "in_house",
+      "source": "Task 032 W12A-2 clinical diary spec: EAU/ROU bladder diary (frequency, nocturia, urgency/discomfort)",
+      "case_tags": [
+        "chronic_prostatitis"
+      ]
+    }
+  ],
+  "guidelines": {
+    "RU": [
+      {
+        "id": "ru_migraine",
+        "issuer": "Минздрав России",
+        "title": "Мигрень",
+        "year": 2024,
+        "icd10": [
+          "G43",
+          "G43.0",
+          "G43.1",
+          "G43.9"
+        ],
+        "icd11": [
+          "8A80"
+        ],
+        "required_scales": [
+          "red_flags_snnoop10",
+          "midas"
+        ],
+        "case_ids": [
+          "migraine"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_chronic_venous",
+        "issuer": "Минздрав России",
+        "title": "Хронические заболевания вен",
+        "year": 2023,
+        "icd10": [
+          "I83",
+          "I83.9"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "peg3"
+        ],
+        "case_ids": [
+          "phlebectomy"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_chronic_prostatitis",
+        "issuer": "Минздрав России",
+        "title": "Хронический простатит",
+        "year": 2023,
+        "icd10": [
+          "N41.1",
+          "N40"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "ipss",
+          "peg3"
+        ],
+        "case_ids": [
+          "chronic_prostatitis"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_carpal_tunnel",
+        "issuer": "Минздрав России",
+        "title": "Туннельные невропатии",
+        "year": 2024,
+        "icd10": [
+          "G56.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "bctq",
+          "dn4"
+        ],
+        "case_ids": [
+          "carpal_tunnel"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_postpartum_depression",
+        "issuer": "Минздрав России",
+        "title": "Послеродовая депрессия",
+        "year": 2024,
+        "icd10": [
+          "O90",
+          "F53.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "epds",
+          "who5"
+        ],
+        "case_ids": [
+          "postpartum_recovery"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_insomnia",
+        "issuer": "Минздрав России",
+        "title": "Хроническая инсомния",
+        "year": 2023,
+        "icd10": [
+          "G47.0",
+          "F51.0"
+        ],
+        "icd11": [
+          "7A00"
+        ],
+        "required_scales": [
+          "ais8_rem",
+          "sleep_chrono"
+        ],
+        "case_ids": [
+          "insomnia_chronic"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_hypertension",
+        "issuer": "Минздрав России",
+        "title": "Артериальная гипертензия у взрослых",
+        "year": 2024,
+        "icd10": [
+          "I10",
+          "I11"
+        ],
+        "icd11": [
+          "BA00"
+        ],
+        "required_scales": [
+          "who5",
+          "findrisc",
+          "dasi"
+        ],
+        "case_ids": [
+          "hypertension"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_inguinal_hernia",
+        "issuer": "Минздрав России",
+        "title": "Паховые грыжи",
+        "year": 2023,
+        "icd10": [
+          "K40"
+        ],
+        "icd11": [
+          "DD51"
+        ],
+        "required_scales": [
+          "peg3",
+          "apais",
+          "dasi",
+          "qor15"
+        ],
+        "case_ids": [
+          "inguinal_hernia"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_septoplasty",
+        "issuer": "Минздрав России",
+        "title": "Искривление перегородки носа",
+        "year": 2023,
+        "icd10": [
+          "J34.2"
+        ],
+        "icd11": [
+          "CA0D"
+        ],
+        "required_scales": [
+          "nose",
+          "apais",
+          "qor15"
+        ],
+        "case_ids": [
+          "septoplasty"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_prediabetes",
+        "issuer": "Минздрав России",
+        "title": "Предиабет",
+        "year": 2024,
+        "icd10": [
+          "R73.0",
+          "E66"
+        ],
+        "icd11": [
+          "5A40"
+        ],
+        "required_scales": [
+          "findrisc",
+          "who5",
+          "dasi"
+        ],
+        "case_ids": [
+          "prediabetes_metabolic"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_vte_prophylaxis",
+        "issuer": "Минздрав России",
+        "title": "Профилактика венозных тромбоэмболических осложнений в хирургической практике",
+        "year": 2023,
+        "icd10": [
+          "I26",
+          "I80",
+          "I82"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [
+          "phlebectomy",
+          "inguinal_hernia"
+        ],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_atrial_fibrillation",
+        "issuer": "Минздрав России",
+        "title": "Фибрилляция предсердий",
+        "year": 2024,
+        "icd10": [
+          "I48"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_ckd",
+        "issuer": "Минздрав России",
+        "title": "Хроническая болезнь почек",
+        "year": 2024,
+        "icd10": [
+          "N18"
+        ],
+        "icd11": [
+          "GB61"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_pneumonia",
+        "issuer": "Минздрав России",
+        "title": "Внебольничная пневмония у взрослых",
+        "year": 2023,
+        "icd10": [
+          "J18"
+        ],
+        "icd11": [
+          "CA40"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_tia_stroke",
+        "issuer": "Минздрав России",
+        "title": "Транзиторная ишемическая атака и ишемический инсульт",
+        "year": 2023,
+        "icd10": [
+          "G45",
+          "I63"
+        ],
+        "icd11": [
+          "8B20"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_tbi",
+        "issuer": "Минздрав России",
+        "title": "Черепно-мозговая травма",
+        "year": 2023,
+        "icd10": [
+          "S06"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      },
+      {
+        "id": "ru_appendicitis",
+        "issuer": "Минздрав России",
+        "title": "Острый аппендицит",
+        "year": 2023,
+        "icd10": [
+          "K35"
+        ],
+        "icd11": [
+          "DB10"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://cr.minzdrav.gov.ru/"
+      }
+    ],
+    "EU": [
+      {
+        "id": "eu_migraine",
+        "issuer": "European Academy of Neurology (EAN)",
+        "title": "Migraine — diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "G43",
+          "G43.0",
+          "G43.1",
+          "G43.9"
+        ],
+        "icd11": [
+          "8A80"
+        ],
+        "required_scales": [
+          "red_flags_snnoop10",
+          "midas"
+        ],
+        "case_ids": [
+          "migraine"
+        ],
+        "official_url": "https://www.ean.org/"
+      },
+      {
+        "id": "eu_chronic_venous",
+        "issuer": "European Society for Vascular Surgery (ESVS)",
+        "title": "Chronic venous disease of the lower limbs",
+        "year": 2022,
+        "icd10": [
+          "I83",
+          "I83.9"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "peg3"
+        ],
+        "case_ids": [
+          "phlebectomy"
+        ],
+        "official_url": "https://www.esvs.org/"
+      },
+      {
+        "id": "eu_chronic_prostatitis",
+        "issuer": "European Association of Urology (EAU)",
+        "title": "Chronic prostatitis / chronic pelvic pain syndrome",
+        "year": 2024,
+        "icd10": [
+          "N41.1",
+          "N40"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "ipss",
+          "peg3"
+        ],
+        "case_ids": [
+          "chronic_prostatitis"
+        ],
+        "official_url": "https://uroweb.org/guidelines"
+      },
+      {
+        "id": "eu_carpal_tunnel",
+        "issuer": "European Academy of Neurology (EAN)",
+        "title": "Carpal tunnel syndrome",
+        "year": 2024,
+        "icd10": [
+          "G56.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "bctq",
+          "dn4"
+        ],
+        "case_ids": [
+          "carpal_tunnel"
+        ],
+        "official_url": "https://www.ean.org/"
+      },
+      {
+        "id": "eu_postpartum_depression",
+        "issuer": "European Psychiatric Association (EPA)",
+        "title": "Perinatal depression — screening and management",
+        "year": 2023,
+        "icd10": [
+          "O90",
+          "F53.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "epds",
+          "who5"
+        ],
+        "case_ids": [
+          "postpartum_recovery"
+        ],
+        "official_url": "https://www.europsy.net/"
+      },
+      {
+        "id": "eu_insomnia",
+        "issuer": "European Sleep Research Society (ESRS)",
+        "title": "Insomnia — diagnosis and treatment",
+        "year": 2023,
+        "icd10": [
+          "G47.0",
+          "F51.0"
+        ],
+        "icd11": [
+          "7A00"
+        ],
+        "required_scales": [
+          "ais8_rem",
+          "sleep_chrono"
+        ],
+        "case_ids": [
+          "insomnia_chronic"
+        ],
+        "official_url": "https://esrs.eu/"
+      },
+      {
+        "id": "eu_hypertension",
+        "issuer": "European Society of Cardiology (ESC)",
+        "title": "Guidelines for the management of elevated blood pressure and hypertension",
+        "year": 2024,
+        "icd10": [
+          "I10",
+          "I11"
+        ],
+        "icd11": [
+          "BA00"
+        ],
+        "required_scales": [
+          "who5",
+          "findrisc",
+          "dasi"
+        ],
+        "case_ids": [
+          "hypertension"
+        ],
+        "official_url": "https://www.escardio.org/Guidelines"
+      },
+      {
+        "id": "eu_inguinal_hernia",
+        "issuer": "European Hernia Society (EHS)",
+        "title": "Inguinal hernia — treatment and management",
+        "year": 2018,
+        "icd10": [
+          "K40"
+        ],
+        "icd11": [
+          "DD51"
+        ],
+        "required_scales": [
+          "peg3",
+          "apais",
+          "dasi",
+          "qor15"
+        ],
+        "case_ids": [
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.ehs.org/"
+      },
+      {
+        "id": "eu_septoplasty",
+        "issuer": "European Rhinologic Society",
+        "title": "Nasal airway obstruction — septoplasty",
+        "year": 2023,
+        "icd10": [
+          "J34.2"
+        ],
+        "icd11": [
+          "CA0D"
+        ],
+        "required_scales": [
+          "nose",
+          "apais",
+          "qor15"
+        ],
+        "case_ids": [
+          "septoplasty"
+        ],
+        "official_url": "https://www.europeanrhinologicsociety.org/"
+      },
+      {
+        "id": "eu_prediabetes",
+        "issuer": "European Association for the Study of Diabetes (EASD)",
+        "title": "Prediabetes — prevention and management of type 2 diabetes",
+        "year": 2023,
+        "icd10": [
+          "R73.0",
+          "E66"
+        ],
+        "icd11": [
+          "5A40"
+        ],
+        "required_scales": [
+          "findrisc",
+          "who5",
+          "dasi"
+        ],
+        "case_ids": [
+          "prediabetes_metabolic"
+        ],
+        "official_url": "https://www.easd.org/"
+      },
+      {
+        "id": "eu_vte_prophylaxis",
+        "issuer": "European Society for Vascular Surgery (ESVS)",
+        "title": "Venous thromboembolism — prophylaxis and management",
+        "year": 2021,
+        "icd10": [
+          "I26",
+          "I80",
+          "I82"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [
+          "phlebectomy",
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.esvs.org/"
+      },
+      {
+        "id": "eu_atrial_fibrillation",
+        "issuer": "European Society of Cardiology (ESC)",
+        "title": "Atrial fibrillation — diagnosis and management",
+        "year": 2024,
+        "icd10": [
+          "I48"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.escardio.org/Guidelines"
+      },
+      {
+        "id": "eu_ckd",
+        "issuer": "KDIGO",
+        "title": "Evaluation and management of chronic kidney disease",
+        "year": 2024,
+        "icd10": [
+          "N18"
+        ],
+        "icd11": [
+          "GB61"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://kdigo.org/"
+      },
+      {
+        "id": "eu_pneumonia",
+        "issuer": "European Respiratory Society (ERS)",
+        "title": "Severe community-acquired pneumonia — management",
+        "year": 2023,
+        "icd10": [
+          "J18"
+        ],
+        "icd11": [
+          "CA40"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.ersnet.org/"
+      },
+      {
+        "id": "eu_tia_stroke",
+        "issuer": "European Stroke Organisation (ESO)",
+        "title": "Transient ischaemic attack and ischaemic stroke — management",
+        "year": 2022,
+        "icd10": [
+          "G45",
+          "I63"
+        ],
+        "icd11": [
+          "8B20"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://eso-stroke.org/"
+      },
+      {
+        "id": "eu_tbi",
+        "issuer": "European Association of Neurosurgical Societies (EANS)",
+        "title": "Traumatic brain injury — diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "S06"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.eans.org/"
+      },
+      {
+        "id": "eu_appendicitis",
+        "issuer": "European Association for Endoscopic Surgery (EAES)",
+        "title": "Acute appendicitis — diagnosis and treatment",
+        "year": 2023,
+        "icd10": [
+          "K35"
+        ],
+        "icd11": [
+          "DB10"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://eaes.eu/"
+      }
+    ],
+    "UK": [
+      {
+        "id": "uk_migraine",
+        "issuer": "NICE",
+        "title": "Headaches in over 12s: diagnosis and management",
+        "year": 2021,
+        "icd10": [
+          "G43",
+          "G43.0",
+          "G43.1",
+          "G43.9"
+        ],
+        "icd11": [
+          "8A80"
+        ],
+        "required_scales": [
+          "red_flags_snnoop10",
+          "midas"
+        ],
+        "case_ids": [
+          "migraine"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_chronic_venous",
+        "issuer": "NICE",
+        "title": "Varicose veins: diagnosis and management",
+        "year": 2013,
+        "icd10": [
+          "I83",
+          "I83.9"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "peg3"
+        ],
+        "case_ids": [
+          "phlebectomy"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_chronic_prostatitis",
+        "issuer": "NICE",
+        "title": "Chronic prostatitis / chronic pelvic pain syndrome",
+        "year": 2023,
+        "icd10": [
+          "N41.1",
+          "N40"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "ipss",
+          "peg3"
+        ],
+        "case_ids": [
+          "chronic_prostatitis"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_carpal_tunnel",
+        "issuer": "NICE",
+        "title": "Carpal tunnel syndrome",
+        "year": 2023,
+        "icd10": [
+          "G56.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "bctq",
+          "dn4"
+        ],
+        "case_ids": [
+          "carpal_tunnel"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_postpartum_depression",
+        "issuer": "NICE",
+        "title": "Antenatal and postnatal mental health: clinical management and service guidance",
+        "year": 2020,
+        "icd10": [
+          "O90",
+          "F53.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "epds",
+          "who5"
+        ],
+        "case_ids": [
+          "postpartum_recovery"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_insomnia",
+        "issuer": "NICE",
+        "title": "Insomnia — management",
+        "year": 2023,
+        "icd10": [
+          "G47.0",
+          "F51.0"
+        ],
+        "icd11": [
+          "7A00"
+        ],
+        "required_scales": [
+          "ais8_rem",
+          "sleep_chrono"
+        ],
+        "case_ids": [
+          "insomnia_chronic"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_hypertension",
+        "issuer": "NICE",
+        "title": "Hypertension in adults: diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "I10",
+          "I11"
+        ],
+        "icd11": [
+          "BA00"
+        ],
+        "required_scales": [
+          "who5",
+          "findrisc",
+          "dasi"
+        ],
+        "case_ids": [
+          "hypertension"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_inguinal_hernia",
+        "issuer": "NICE",
+        "title": "Inguinal hernia — management",
+        "year": 2023,
+        "icd10": [
+          "K40"
+        ],
+        "icd11": [
+          "DD51"
+        ],
+        "required_scales": [
+          "peg3",
+          "apais",
+          "dasi",
+          "qor15"
+        ],
+        "case_ids": [
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_septoplasty",
+        "issuer": "NICE",
+        "title": "Septoplasty for nasal obstruction",
+        "year": 2023,
+        "icd10": [
+          "J34.2"
+        ],
+        "icd11": [
+          "CA0D"
+        ],
+        "required_scales": [
+          "nose",
+          "apais",
+          "qor15"
+        ],
+        "case_ids": [
+          "septoplasty"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_prediabetes",
+        "issuer": "NICE",
+        "title": "Type 2 diabetes: prevention in people at high risk",
+        "year": 2017,
+        "icd10": [
+          "R73.0",
+          "E66"
+        ],
+        "icd11": [
+          "5A40"
+        ],
+        "required_scales": [
+          "findrisc",
+          "who5",
+          "dasi"
+        ],
+        "case_ids": [
+          "prediabetes_metabolic"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_vte_prophylaxis",
+        "issuer": "NICE",
+        "title": "Venous thromboembolism in over 16s: reducing the risk of hospital-acquired deep vein thrombosis or pulmonary embolism",
+        "year": 2019,
+        "icd10": [
+          "I26",
+          "I80",
+          "I82"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [
+          "phlebectomy",
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_atrial_fibrillation",
+        "issuer": "NICE",
+        "title": "Atrial fibrillation: diagnosis and management",
+        "year": 2021,
+        "icd10": [
+          "I48"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_ckd",
+        "issuer": "NICE",
+        "title": "Chronic kidney disease: assessment and management",
+        "year": 2021,
+        "icd10": [
+          "N18"
+        ],
+        "icd11": [
+          "GB61"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_pneumonia",
+        "issuer": "NICE",
+        "title": "Pneumonia in adults: diagnosis and management",
+        "year": 2019,
+        "icd10": [
+          "J18"
+        ],
+        "icd11": [
+          "CA40"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_tia_stroke",
+        "issuer": "NICE",
+        "title": "Stroke and transient ischaemic attack in over 16s: diagnosis and initial management",
+        "year": 2022,
+        "icd10": [
+          "G45",
+          "I63"
+        ],
+        "icd11": [
+          "8B20"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_tbi",
+        "issuer": "NICE",
+        "title": "Head injury: assessment and early management",
+        "year": 2023,
+        "icd10": [
+          "S06"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      },
+      {
+        "id": "uk_appendicitis",
+        "issuer": "NICE",
+        "title": "Appendicitis — diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "K35"
+        ],
+        "icd11": [
+          "DB10"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.nice.org.uk/guidance"
+      }
+    ],
+    "DE": [
+      {
+        "id": "de_migraine",
+        "issuer": "AWMF",
+        "title": "Migräne — Diagnostik und Therapie",
+        "year": 2024,
+        "icd10": [
+          "G43",
+          "G43.0",
+          "G43.1",
+          "G43.9"
+        ],
+        "icd11": [
+          "8A80"
+        ],
+        "required_scales": [
+          "red_flags_snnoop10",
+          "midas"
+        ],
+        "case_ids": [
+          "migraine"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_chronic_venous",
+        "issuer": "AWMF",
+        "title": "Chronische venöse Insuffizienz — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "I83",
+          "I83.9"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "peg3"
+        ],
+        "case_ids": [
+          "phlebectomy"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_chronic_prostatitis",
+        "issuer": "AWMF",
+        "title": "Chronische Prostatitis / Chronisches Beckenschmerzsyndrom",
+        "year": 2023,
+        "icd10": [
+          "N41.1",
+          "N40"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "ipss",
+          "peg3"
+        ],
+        "case_ids": [
+          "chronic_prostatitis"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_carpal_tunnel",
+        "issuer": "AWMF",
+        "title": "Karpaltunnelsyndrom — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "G56.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "bctq",
+          "dn4"
+        ],
+        "case_ids": [
+          "carpal_tunnel"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_postpartum_depression",
+        "issuer": "AWMF",
+        "title": "Peripartale psychische Störungen: Diagnostik und Therapie",
+        "year": 2024,
+        "icd10": [
+          "O90",
+          "F53.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "epds",
+          "who5"
+        ],
+        "case_ids": [
+          "postpartum_recovery"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_insomnia",
+        "issuer": "AWMF",
+        "title": "Nicht erholsamer Schlaf/Schlafstörungen — Insomnie",
+        "year": 2023,
+        "icd10": [
+          "G47.0",
+          "F51.0"
+        ],
+        "icd11": [
+          "7A00"
+        ],
+        "required_scales": [
+          "ais8_rem",
+          "sleep_chrono"
+        ],
+        "case_ids": [
+          "insomnia_chronic"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_hypertension",
+        "issuer": "AWMF",
+        "title": "Arterielle Hypertonie — Diagnostik und Therapie",
+        "year": 2024,
+        "icd10": [
+          "I10",
+          "I11"
+        ],
+        "icd11": [
+          "BA00"
+        ],
+        "required_scales": [
+          "who5",
+          "findrisc",
+          "dasi"
+        ],
+        "case_ids": [
+          "hypertension"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_inguinal_hernia",
+        "issuer": "AWMF",
+        "title": "Leistenhernie — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "K40"
+        ],
+        "icd11": [
+          "DD51"
+        ],
+        "required_scales": [
+          "peg3",
+          "apais",
+          "dasi",
+          "qor15"
+        ],
+        "case_ids": [
+          "inguinal_hernia"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_septoplasty",
+        "issuer": "AWMF",
+        "title": "Septumdeviation und Septumplastik",
+        "year": 2023,
+        "icd10": [
+          "J34.2"
+        ],
+        "icd11": [
+          "CA0D"
+        ],
+        "required_scales": [
+          "nose",
+          "apais",
+          "qor15"
+        ],
+        "case_ids": [
+          "septoplasty"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_prediabetes",
+        "issuer": "AWMF",
+        "title": "Prädiabetes und Diabetes Typ 2 — Prävention",
+        "year": 2024,
+        "icd10": [
+          "R73.0",
+          "E66"
+        ],
+        "icd11": [
+          "5A40"
+        ],
+        "required_scales": [
+          "findrisc",
+          "who5",
+          "dasi"
+        ],
+        "case_ids": [
+          "prediabetes_metabolic"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_vte_prophylaxis",
+        "issuer": "AWMF",
+        "title": "Prophylaxe der venösen Thromboembolie (VTE)",
+        "year": 2023,
+        "icd10": [
+          "I26",
+          "I80",
+          "I82"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [
+          "phlebectomy",
+          "inguinal_hernia"
+        ],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_atrial_fibrillation",
+        "issuer": "AWMF",
+        "title": "Vorhofflimmern — Diagnostik und Therapie",
+        "year": 2024,
+        "icd10": [
+          "I48"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_ckd",
+        "issuer": "AWMF",
+        "title": "Chronische Nierenkrankheit (CKD) — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "N18"
+        ],
+        "icd11": [
+          "GB61"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_pneumonia",
+        "issuer": "AWMF",
+        "title": "Ambulant erworbene Pneumonie",
+        "year": 2023,
+        "icd10": [
+          "J18"
+        ],
+        "icd11": [
+          "CA40"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_tia_stroke",
+        "issuer": "AWMF",
+        "title": "Transitorische ischämische Attacke und ischämischer Schlaganfall",
+        "year": 2023,
+        "icd10": [
+          "G45",
+          "I63"
+        ],
+        "icd11": [
+          "8B20"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_tbi",
+        "issuer": "AWMF",
+        "title": "Schädel-Hirn-Trauma — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "S06"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      },
+      {
+        "id": "de_appendicitis",
+        "issuer": "AWMF",
+        "title": "Akute Appendizitis — Diagnostik und Therapie",
+        "year": 2023,
+        "icd10": [
+          "K35"
+        ],
+        "icd11": [
+          "DB10"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://register.awmf.org/"
+      }
+    ],
+    "US": [
+      {
+        "id": "us_migraine",
+        "issuer": "American Academy of Neurology (AAN)",
+        "title": "Migraine — diagnosis and treatment",
+        "year": 2021,
+        "icd10": [
+          "G43",
+          "G43.0",
+          "G43.1",
+          "G43.9"
+        ],
+        "icd11": [
+          "8A80"
+        ],
+        "required_scales": [
+          "red_flags_snnoop10",
+          "midas"
+        ],
+        "case_ids": [
+          "migraine"
+        ],
+        "official_url": "https://www.aan.com/Guidelines"
+      },
+      {
+        "id": "us_chronic_venous",
+        "issuer": "Society for Vascular Surgery (SVS)",
+        "title": "Chronic venous disease — varicose veins",
+        "year": 2023,
+        "icd10": [
+          "I83",
+          "I83.9"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "peg3"
+        ],
+        "case_ids": [
+          "phlebectomy"
+        ],
+        "official_url": "https://www.svs.org/"
+      },
+      {
+        "id": "us_chronic_prostatitis",
+        "issuer": "American Urological Association (AUA)",
+        "title": "Chronic prostatitis/chronic pelvic pain syndrome",
+        "year": 2022,
+        "icd10": [
+          "N41.1",
+          "N40"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "ipss",
+          "peg3"
+        ],
+        "case_ids": [
+          "chronic_prostatitis"
+        ],
+        "official_url": "https://www.auanet.org/guidelines-and-quality/guidelines"
+      },
+      {
+        "id": "us_carpal_tunnel",
+        "issuer": "American Academy of Neurology (AAN)",
+        "title": "Carpal tunnel syndrome",
+        "year": 2023,
+        "icd10": [
+          "G56.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "bctq",
+          "dn4"
+        ],
+        "case_ids": [
+          "carpal_tunnel"
+        ],
+        "official_url": "https://www.aan.com/Guidelines"
+      },
+      {
+        "id": "us_postpartum_depression",
+        "issuer": "American College of Obstetricians and Gynecologists (ACOG)",
+        "title": "Screening and diagnosis of mental health conditions during pregnancy and postpartum",
+        "year": 2023,
+        "icd10": [
+          "O90",
+          "F53.0"
+        ],
+        "icd11": [],
+        "required_scales": [
+          "epds",
+          "who5"
+        ],
+        "case_ids": [
+          "postpartum_recovery"
+        ],
+        "official_url": "https://www.acog.org/"
+      },
+      {
+        "id": "us_insomnia",
+        "issuer": "American Academy of Sleep Medicine (AASM)",
+        "title": "Behavioral and psychological treatments for chronic insomnia disorder in adults",
+        "year": 2021,
+        "icd10": [
+          "G47.0",
+          "F51.0"
+        ],
+        "icd11": [
+          "7A00"
+        ],
+        "required_scales": [
+          "ais8_rem",
+          "sleep_chrono"
+        ],
+        "case_ids": [
+          "insomnia_chronic"
+        ],
+        "official_url": "https://aasm.org/"
+      },
+      {
+        "id": "us_hypertension",
+        "issuer": "American College of Cardiology / American Heart Association (ACC/AHA)",
+        "title": "Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults",
+        "year": 2025,
+        "icd10": [
+          "I10",
+          "I11"
+        ],
+        "icd11": [
+          "BA00"
+        ],
+        "required_scales": [
+          "who5",
+          "findrisc",
+          "dasi"
+        ],
+        "case_ids": [
+          "hypertension"
+        ],
+        "official_url": "https://www.acc.org/Guidelines"
+      },
+      {
+        "id": "us_inguinal_hernia",
+        "issuer": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)",
+        "title": "Inguinal hernia — laparoscopic and open repair",
+        "year": 2023,
+        "icd10": [
+          "K40"
+        ],
+        "icd11": [
+          "DD51"
+        ],
+        "required_scales": [
+          "peg3",
+          "apais",
+          "dasi",
+          "qor15"
+        ],
+        "case_ids": [
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.sages.org/"
+      },
+      {
+        "id": "us_septoplasty",
+        "issuer": "American Academy of Otolaryngology–Head and Neck Surgery (AAO-HNS)",
+        "title": "Nasal airway obstruction — septoplasty",
+        "year": 2023,
+        "icd10": [
+          "J34.2"
+        ],
+        "icd11": [
+          "CA0D"
+        ],
+        "required_scales": [
+          "nose",
+          "apais",
+          "qor15"
+        ],
+        "case_ids": [
+          "septoplasty"
+        ],
+        "official_url": "https://www.entnet.org/"
+      },
+      {
+        "id": "us_prediabetes",
+        "issuer": "American Diabetes Association (ADA)",
+        "title": "Standards of Care in Diabetes — classification, prevention and screening",
+        "year": 2025,
+        "icd10": [
+          "R73.0",
+          "E66"
+        ],
+        "icd11": [
+          "5A40"
+        ],
+        "required_scales": [
+          "findrisc",
+          "who5",
+          "dasi"
+        ],
+        "case_ids": [
+          "prediabetes_metabolic"
+        ],
+        "official_url": "https://professional.diabetes.org/standards-of-care"
+      },
+      {
+        "id": "us_vte_prophylaxis",
+        "issuer": "American College of Chest Physicians (ACCP)",
+        "title": "Antithrombotic therapy for VTE disease — prophylaxis and treatment",
+        "year": 2021,
+        "icd10": [
+          "I26",
+          "I80",
+          "I82"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [
+          "phlebectomy",
+          "inguinal_hernia"
+        ],
+        "official_url": "https://www.chestnet.org/"
+      },
+      {
+        "id": "us_atrial_fibrillation",
+        "issuer": "American College of Cardiology / American Heart Association (ACC/AHA)",
+        "title": "Atrial fibrillation: diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "I48"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.acc.org/Guidelines"
+      },
+      {
+        "id": "us_ckd",
+        "issuer": "KDIGO",
+        "title": "Evaluation and management of chronic kidney disease",
+        "year": 2024,
+        "icd10": [
+          "N18"
+        ],
+        "icd11": [
+          "GB61"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://kdigo.org/"
+      },
+      {
+        "id": "us_pneumonia",
+        "issuer": "American Thoracic Society / Infectious Diseases Society of America (ATS/IDSA)",
+        "title": "Diagnosis and treatment of adults with community-acquired pneumonia",
+        "year": 2019,
+        "icd10": [
+          "J18"
+        ],
+        "icd11": [
+          "CA40"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.thoracic.org/"
+      },
+      {
+        "id": "us_tia_stroke",
+        "issuer": "American Heart Association / American Stroke Association (AHA/ASA)",
+        "title": "Early management of acute ischemic stroke and transient ischemic attack",
+        "year": 2019,
+        "icd10": [
+          "G45",
+          "I63"
+        ],
+        "icd11": [
+          "8B20"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.ahajournals.org/"
+      },
+      {
+        "id": "us_tbi",
+        "issuer": "Brain Trauma Foundation (BTF)",
+        "title": "Guidelines for the management of severe traumatic brain injury",
+        "year": 2017,
+        "icd10": [
+          "S06"
+        ],
+        "icd11": [],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://braintrauma.org/"
+      },
+      {
+        "id": "us_appendicitis",
+        "issuer": "Society of American Gastrointestinal and Endoscopic Surgeons (SAGES)",
+        "title": "Acute appendicitis — diagnosis and management",
+        "year": 2023,
+        "icd10": [
+          "K35"
+        ],
+        "icd11": [
+          "DB10"
+        ],
+        "required_scales": [],
+        "case_ids": [],
+        "official_url": "https://www.sages.org/"
+      }
+    ]
+  }
+}

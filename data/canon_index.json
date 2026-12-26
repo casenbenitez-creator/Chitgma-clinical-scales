@@ -1,0 +1,2346 @@
+{
+  "schema_version": "1.0.0",
+  "platform": "https://chitgma.org",
+  "provenance": "Bibliographic metadata verified via NCBI PubMed E-utilities and Crossref; abstracts and verbatim copyrighted items intentionally omitted.",
+  "instrument_count": 58,
+  "restricted_excluded_from_item_distribution": [
+    "hit6_restricted",
+    "hads_restricted",
+    "isi_restricted"
+  ],
+  "instruments": [
+    {
+      "id": "id_migraine",
+      "name": "ID-Migraine",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "higher = higher migraine probability (1 point per 'Yes': nausea, photophobia, disability)",
+      "cutoffs": {
+        "positive": ">= 2 (sensitivity 0.81, specificity 0.75)",
+        "subthreshold_A2": "== 1 (preserved in A2 dwell-time stratification, NOT discarded as control)"
+      },
+      "citation": {
+        "pmid": "12913201",
+        "doi": "10.1212/01.wnl.0000078940.53438.83",
+        "title": "A self-administered screener for migraine in primary care: The ID Migraine validation study.",
+        "authors": [
+          "Lipton RB",
+          "Dodick D",
+          "Sadovsky R",
+          "Kolodner K",
+          "Endicott J",
+          "Hettiarachchi J"
+        ],
+        "journal": "Neurology",
+        "year": "2003"
+      }
+    },
+    {
+      "id": "midas",
+      "name": "MIDAS (Migraine Disability Assessment)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        450
+      ],
+      "polarity": "higher = greater headache-related disability (sum of lost/reduced days over past 3 months)",
+      "cutoffs": {
+        "Grade I (little/no)": "0-5",
+        "Grade II (mild)": "6-10",
+        "Grade III (moderate)": "11-20",
+        "Grade IV (severe)": ">= 21",
+        "triage_high": ">= 11"
+      },
+      "citation": {
+        "pmid": "11294956",
+        "doi": "10.1212/wnl.56.suppl_1.s20",
+        "title": "Development and testing of the Migraine Disability Assessment (MIDAS) Questionnaire to assess headache-related disability.",
+        "authors": [
+          "Stewart WF",
+          "Lipton RB",
+          "Dowson AJ",
+          "Sawyer J"
+        ],
+        "journal": "Neurology",
+        "year": "2001"
+      }
+    },
+    {
+      "id": "vars",
+      "name": "VARS (Visual Aura Rating Scale)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        10
+      ],
+      "polarity": "higher = higher probability of migraine visual aura (weighted sum)",
+      "cutoffs": {
+        "positive": ">= 5 (sensitivity 91-96%, specificity 96-98%)"
+      },
+      "citation": {
+        "pmid": "16162257",
+        "doi": "10.1111/j.1468-2982.2005.00955.x",
+        "title": "The Visual Aura Rating Scale (VARS) for migraine aura diagnosis.",
+        "authors": [
+          "Eriksen MK",
+          "Thomsen LL",
+          "Olesen J"
+        ],
+        "journal": "Cephalalgia : an international journal of headache",
+        "year": "2005"
+      }
+    },
+    {
+      "id": "phq4",
+      "name": "PHQ-4 (Ultra-Brief Anxiety & Depression Screen: GAD-2 + PHQ-2)",
+      "domain": "A",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        12
+      ],
+      "polarity": "higher = greater anxiety/depression symptom frequency over past 2 weeks (0=Not at all .. 3=Nearly every day)",
+      "cutoffs": {
+        "normal": "0-2",
+        "mild": "3-5",
+        "moderate": "6-8",
+        "severe": "9-12",
+        "subscale_positive": "GAD-2 >= 3 or PHQ-2 >= 3"
+      },
+      "citation": {
+        "pmid": "19996233",
+        "doi": "10.1176/appi.psy.50.6.613",
+        "title": "An ultra-brief screening scale for anxiety and depression: the PHQ-4.",
+        "authors": [
+          "Kroenke K",
+          "Spitzer RL",
+          "Williams JB",
+          "Löwe B"
+        ],
+        "journal": "Psychosomatics",
+        "year": "2009"
+      }
+    },
+    {
+      "id": "phq9",
+      "name": "PHQ-9 (Patient Health Questionnaire-9)",
+      "domain": "A",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        27
+      ],
+      "polarity": "higher = more severe depressive symptoms over past 2 weeks (each item 0..3)",
+      "cutoffs": {
+        "minimal": "0-4",
+        "mild": "5-9",
+        "moderate": "10-14",
+        "moderately_severe": "15-19",
+        "severe": "20-27",
+        "positive_screen": ">= 10",
+        "SAFETY_ITEM_9": "phq9_q9 >= 1 ALWAYS raises item9_positive + safety_flag regardless of total score!"
+      },
+      "citation": {
+        "pmid": "11556941",
+        "doi": "10.1046/j.1525-1497.2001.016009606.x",
+        "title": "The PHQ-9: validity of a brief depression severity measure.",
+        "authors": [
+          "Kroenke K",
+          "Spitzer RL",
+          "Williams JB"
+        ],
+        "journal": "Journal of general internal medicine",
+        "year": "2001"
+      }
+    },
+    {
+      "id": "gad7",
+      "name": "GAD-7 (Generalized Anxiety Disorder-7)",
+      "domain": "A",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        21
+      ],
+      "polarity": "higher = more severe anxiety symptoms over past 2 weeks (each item 0..3)",
+      "cutoffs": {
+        "minimal": "0-4",
+        "mild": "5-9",
+        "moderate": "10-14",
+        "severe": "15-21",
+        "positive_screen": ">= 10"
+      },
+      "citation": {
+        "pmid": "16717171",
+        "doi": "10.1001/archinte.166.10.1092",
+        "title": "A brief measure for assessing generalized anxiety disorder: the GAD-7.",
+        "authors": [
+          "Spitzer RL",
+          "Kroenke K",
+          "Williams JB",
+          "Löwe B"
+        ],
+        "journal": "Archives of internal medicine",
+        "year": "2006"
+      }
+    },
+    {
+      "id": "ais8",
+      "name": "AIS-8 / AIS-3 (Athens Insomnia Scale, ICD-10)",
+      "domain": "S",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        24
+      ],
+      "polarity": "higher = worse insomnia severity (0=no problem .. 3=very serious problem; q1-q5 nighttime, q6-q8 daytime)",
+      "cutoffs": {
+        "AIS-3_screen (q1,q2,q6)": ">= 3 (max 9)",
+        "AIS-8_cutoff": ">= 6 (Soldatos et al. 2000: sensitivity 93%, specificity 85%)",
+        "bands": "0-5 normal, 6-9 mild, 10-15 moderate, 16-24 severe"
+      },
+      "citation": {
+        "pmid": "11033374",
+        "doi": "10.1016/s0022-3999(00)00095-7",
+        "title": "Athens Insomnia Scale: validation of an instrument based on ICD-10 criteria.",
+        "authors": [
+          "Soldatos CR",
+          "Dikeos DG",
+          "Paparrigopoulos TJ"
+        ],
+        "journal": "Journal of psychosomatic research",
+        "year": "2000"
+      }
+    },
+    {
+      "id": "rmeq",
+      "name": "rMEQ (Reduced Morningness-Eveningness Questionnaire, Adan & Almirall 1991)",
+      "domain": "S",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        4,
+        25
+      ],
+      "polarity": "CRITICAL: HIGHER score = MORNING type ('lark'), LOWER score = EVENING type ('owl')! q1 early wake 05:00-06:30 = 5, late 11:00-12:00 = 1; q2 very refreshed = 4, very tired = 1; q3 early sleep need 20:00-21:00 = 5, late 01:45-03:00 = 1; q4 morning peak 05:00-08:00 = 5, night 22:00-05:00 = 1; q5 definitely morning = 6, definitely evening = 0.",
+      "cutoffs": {
+        "evening": "4-11",
+        "intermediate": "12-17",
+        "morning": "18-25"
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.1016/0191-8869(91)90110-w",
+        "title": "Horne &amp; Östberg morningness-eveningness questionnaire: A reduced scale",
+        "authors": [
+          "Adan Ana",
+          "Almirall Helena"
+        ],
+        "journal": "Personality and Individual Differences",
+        "year": "1991"
+      }
+    },
+    {
+      "id": "asrs5_attention_screen",
+      "name": "Attention & Mental Fatigue Screen (vs WHO ASRS-5 Ustun et al. 2017)",
+      "domain": "C",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        20
+      ],
+      "polarity": "higher = greater self-reported attention/executive difficulties and mental fatigue (0=Never .. 4=Very often)",
+      "cutoffs": {
+        "in_house_5item_max": 20,
+        "C_level_1": ">= 8 or q5 >= 3",
+        "C_level_2": ">= 12 or inattention >= 8",
+        "WHO_ASRS5_original_note": "Official WHO ASRS-5 (Ustun 2017, JAMA Psychiatry) has 6 DSM-5 items with RiskSLIM weights (0-24, cutoff >= 14). Our 5-item block has max 20 (incl. q5 mental fatigue bridge) — NEVER print 'out of 24'!"
+      },
+      "citation": {
+        "pmid": "28384801",
+        "doi": "10.1001/jamapsychiatry.2017.0298",
+        "title": "The World Health Organization Adult Attention-Deficit/Hyperactivity Disorder Self-Report Screening Scale for DSM-5.",
+        "authors": [
+          "Ustun B",
+          "Adler LA",
+          "Rudin C",
+          "Faraone SV",
+          "Spencer TJ",
+          "Berglund P"
+        ],
+        "journal": "JAMA psychiatry",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "ucla3",
+      "name": "UCLA-3 (Three-Item Loneliness Scale, Hughes et al. 2004)",
+      "domain": "D",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        3,
+        9
+      ],
+      "polarity": "higher = greater perceived loneliness (1=Hardly ever, 2=Some of the time, 3=Often)",
+      "cutoffs": {
+        "lonely": ">= 6"
+      },
+      "citation": {
+        "pmid": "18504506",
+        "doi": "10.1177/0164027504268574",
+        "title": "A Short Scale for Measuring Loneliness in Large Surveys: Results From Two Population-Based Studies.",
+        "authors": [
+          "Hughes ME",
+          "Waite LJ",
+          "Hawkley LC",
+          "Cacioppo JT"
+        ],
+        "journal": "Research on aging",
+        "year": "2004"
+      }
+    },
+    {
+      "id": "bbgs",
+      "name": "BBGS (Brief Biosocial Gambling Screen — Gambling / Betting / High-Risk Trading)",
+      "domain": "R",
+      "status": "planned_8b",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "higher = greater gambling / leveraged trading disorder risk (past 12 months, Yes=1 / No=0)",
+      "cutoffs": {
+        "positive_screen": ">= 1 (sensitivity 0.96, specificity 0.99 in Gebauer 2010)"
+      },
+      "citation": {
+        "pmid": "20181303",
+        "doi": "10.1177/070674371005500204",
+        "title": "Optimizing DSM-IV-TR classification accuracy: a brief biosocial screen for detecting current gambling disorders among gamblers in the general household population.",
+        "authors": [
+          "Gebauer L",
+          "LaBrie R",
+          "Shaffer HJ"
+        ],
+        "journal": "Canadian journal of psychiatry. Revue canadienne de psychiatrie",
+        "year": "2010"
+      }
+    },
+    {
+      "id": "audit_c",
+      "name": "AUDIT-C (WHO Alcohol Use Disorders Identification Test — Concise)",
+      "domain": "R",
+      "status": "planned_8b",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        12
+      ],
+      "polarity": "higher = greater hazardous drinking / AUD risk (each item 0..4)",
+      "cutoffs": {
+        "men_positive": ">= 4",
+        "women_positive": ">= 3",
+        "sex_unknown_conservative": ">= 3"
+      },
+      "citation": {
+        "pmid": "9835306",
+        "doi": "10.1111/j.1530-0277.1998.tb03991.x",
+        "title": "The AUDIT alcohol consumption questions: reliability, validity, and responsiveness to change in older male primary care patients.",
+        "authors": [
+          "Bradley KA",
+          "McDonell MB",
+          "Bush K",
+          "Kivlahan DR",
+          "Diehr P",
+          "Fihn SD"
+        ],
+        "journal": "Alcoholism, clinical and experimental research",
+        "year": "1998"
+      }
+    },
+    {
+      "id": "hsi",
+      "name": "HSI (Heaviness of Smoking Index — adapted for all nicotine forms)",
+      "domain": "R",
+      "status": "planned_8b",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        6
+      ],
+      "polarity": "higher = stronger physiological nicotine dependence (TTFC: <=5min=3, 6-30=2, 31-60=1, >60=0; CPD: <=10=0, 11-20=1, 21-30=2, >=31=3)",
+      "cutoffs": {
+        "low": "0-2",
+        "moderate": "3-4",
+        "high": "5-6"
+      },
+      "citation": {
+        "pmid": "2758152",
+        "doi": "10.1111/j.1360-0443.1989.tb03059.x",
+        "title": "Measuring the heaviness of smoking: using self-reported time to the first cigarette of the day and number of cigarettes smoked per day.",
+        "authors": [
+          "Heatherton TF",
+          "Kozlowski LT",
+          "Frecker RC",
+          "Rickert W",
+          "Robinson J"
+        ],
+        "journal": "British journal of addiction",
+        "year": "1989"
+      }
+    },
+    {
+      "id": "taps1",
+      "name": "TAPS-1 (NIDA Tobacco, Alcohol, Prescription Medication, and Other Substance Use Tool)",
+      "domain": "R",
+      "status": "planned_8b",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        4
+      ],
+      "polarity": "past 12 months frequency (Never=0, Less than monthly=1, Monthly=2, Weekly=3, Daily/almost daily=4); any >= 1 is a positive screen for that substance class",
+      "cutoffs": {
+        "positive_any_substance": "frequency != 'never' (>= 1)"
+      },
+      "citation": {
+        "pmid": "27595276",
+        "doi": "10.7326/M16-0317",
+        "title": "Performance of the Tobacco, Alcohol, Prescription Medication, and Other Substance Use (TAPS) Tool for Substance Use Screening in Primary Care Patients.",
+        "authors": [
+          "McNeely J",
+          "Wu LT",
+          "Subramaniam G",
+          "Sharma G",
+          "Cathers LA",
+          "Svikis D"
+        ],
+        "journal": "Annals of internal medicine",
+        "year": "2016"
+      }
+    },
+    {
+      "id": "ehi_annett_laterality",
+      "name": "Edinburgh Handedness Inventory (Oldfield 1971) & Annett (1970) Laterality",
+      "domain": "N",
+      "status": "planned_8b",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        -100,
+        100
+      ],
+      "polarity": "Laterality Quotient LQ = 100 * (R - L) / (R + L): -100 = pure left, 0 = mixed/ambidextrous, +100 = pure right",
+      "cutoffs": {
+        "left": "LQ <= -40",
+        "mixed": "-40 < LQ < +40",
+        "right": "LQ >= +40"
+      },
+      "citation": {
+        "pmid": "5146491",
+        "doi": "10.1016/0028-3932(71)90067-4",
+        "title": "The assessment and analysis of handedness: the Edinburgh inventory.",
+        "authors": [
+          "Oldfield RC"
+        ],
+        "journal": "Neuropsychologia",
+        "year": "1971"
+      }
+    },
+    {
+      "id": "hit6_restricted",
+      "name": "HIT-6 (Headache Impact Test-6) — RESTRICTED / LEGACY READ-ONLY",
+      "domain": "P",
+      "status": "legacy_restricted",
+      "license": "paid_restricted",
+      "public_distribution_allowed": false,
+      "score_range": [
+        36,
+        78
+      ],
+      "polarity": "higher = greater headache impact (item values strictly in {6, 8, 10, 11, 13})",
+      "cutoffs": {
+        "none": "36-49",
+        "some": "50-55",
+        "substantial": "56-59",
+        "severe": "60-78"
+      },
+      "citation": {
+        "pmid": "14651415",
+        "doi": "10.1023/a:1026119331193",
+        "title": "A six-item short-form survey for measuring headache impact: the HIT-6.",
+        "authors": [
+          "Kosinski M",
+          "Bayliss MS",
+          "Bjorner JB",
+          "Ware JE",
+          "Garber WH",
+          "Batenhorst A"
+        ],
+        "journal": "Quality of life research : an international journal of quality of life aspects of treatment, care and rehabilitation",
+        "year": "2003"
+      }
+    },
+    {
+      "id": "hads_restricted",
+      "name": "HADS (Hospital Anxiety and Depression Scale) — RESTRICTED / LEGACY READ-ONLY",
+      "domain": "A",
+      "status": "legacy_restricted",
+      "license": "paid_restricted",
+      "public_distribution_allowed": false,
+      "score_range": [
+        0,
+        21
+      ],
+      "polarity": "higher = more severe anxiety/depression per subscale (0..21 each)",
+      "cutoffs": {
+        "normal": "0-7",
+        "subclinical": "8-10",
+        "clinical": "11-21"
+      },
+      "citation": {
+        "pmid": "6880820",
+        "doi": "10.1111/j.1600-0447.1983.tb09716.x",
+        "title": "The hospital anxiety and depression scale.",
+        "authors": [
+          "Zigmond AS",
+          "Snaith RP"
+        ],
+        "journal": "Acta psychiatrica Scandinavica",
+        "year": "1983"
+      }
+    },
+    {
+      "id": "isi_restricted",
+      "name": "ISI (Insomnia Severity Index) — RESTRICTED / NOT USED IN PUBLIC FUNNEL",
+      "domain": "S",
+      "status": "legacy_restricted",
+      "license": "paid_restricted",
+      "public_distribution_allowed": false,
+      "score_range": [
+        0,
+        28
+      ],
+      "polarity": "higher = more severe insomnia (each item 0..4)",
+      "cutoffs": {
+        "none": "0-7",
+        "subthreshold": "8-14",
+        "moderate": "15-21",
+        "severe": "22-28"
+      },
+      "citation": {
+        "pmid": "11438246",
+        "doi": "10.1016/s1389-9457(00)00065-4",
+        "title": "Validation of the Insomnia Severity Index as an outcome measure for insomnia research.",
+        "authors": [
+          "Bastien CH",
+          "Vallières A",
+          "Morin CM"
+        ],
+        "journal": "Sleep medicine",
+        "year": "2001"
+      }
+    },
+    {
+      "id": "bps",
+      "name": "BPS (Brief Pornography Screen, Kraus et al. 2020)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        10
+      ],
+      "polarity": "higher = greater problematic pornography use over past 6 months (0=Never, 1=Occasionally, 2=Very often)",
+      "cutoffs": {
+        "positive_screen": ">= 4 (Kraus et al. 2020; high sensitivity across 5 clinical and community samples)"
+      },
+      "citation": {
+        "pmid": "32644937",
+        "doi": "10.1556/2006.2020.00038",
+        "title": "Validation of a Brief Pornography Screen across multiple samples.",
+        "authors": [
+          "Kraus SW",
+          "Gola M",
+          "Grubbs JB",
+          "Kowalewska E",
+          "Hoff RA",
+          "Lew-Starowicz M",
+          "Martino S",
+          "Shirk SD",
+          "Potenza MN"
+        ],
+        "journal": "Journal of behavioral addictions",
+        "year": "2020"
+      }
+    },
+    {
+      "id": "ppcs6",
+      "name": "PPCS-6 (Problematic Pornography Consumption Scale — Short Version, Bothe et al. 2021)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        6,
+        42
+      ],
+      "polarity": "higher = greater problematic pornography consumption across 6 Griffiths addiction components (1=Never .. 7=All the time)",
+      "cutoffs": {
+        "positive_screen": ">= 20 (Bothe et al. 2021, Journal of Sex Research, N=16,077 across 3 samples)"
+      },
+      "citation": {
+        "pmid": "31995398",
+        "doi": "10.1080/00224499.2020.1716205",
+        "title": "The Short Version of the Problematic Pornography Consumption Scale (PPCS-6): A Reliable and Valid Measure in General and Treatment-Seeking Populations.",
+        "authors": [
+          "Bőthe B",
+          "Tóth-Király I",
+          "Demetrovics Z",
+          "Orosz G"
+        ],
+        "journal": "Journal of sex research",
+        "year": "2021"
+      }
+    },
+    {
+      "id": "bsas",
+      "name": "BSAS (Bergen Shopping Addiction Scale, Andreassen et al. 2015)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        28
+      ],
+      "polarity": "higher = greater compulsive shopping/buying addiction over past 12 months (0=Completely disagree .. 4=Completely agree)",
+      "cutoffs": {
+        "polythetic_positive": ">= 4 of 7 items scored 3 (Agree) or 4 (Completely agree) per Andreassen et al. 2015"
+      },
+      "citation": {
+        "pmid": "26441749",
+        "doi": "10.3389/fpsyg.2015.01374",
+        "title": "The Bergen Shopping Addiction Scale: reliability and validity of a brief screening test.",
+        "authors": [
+          "Andreassen CS",
+          "Griffiths MD",
+          "Pallesen S",
+          "Bilder RM",
+          "Torsheim T",
+          "Aboujaoude E"
+        ],
+        "journal": "Frontiers in psychology",
+        "year": "2015"
+      }
+    },
+    {
+      "id": "rli",
+      "name": "RLI (Risky Loot-Box Index — Loot Boxes / Gacha / Skins, Brooks & Clark 2019)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        5,
+        25
+      ],
+      "polarity": "higher = riskier loot-box / gacha / randomized in-game purchase behavior (1=Strongly disagree .. 5=Strongly agree)",
+      "cutoffs": {
+        "continuous_scale": "5-25 (Brooks & Clark 2019); operational high-risk flag >= 15 (mean >= 3.0) for clinician review"
+      },
+      "citation": {
+        "pmid": "31030176",
+        "doi": "10.1016/j.addbeh.2019.04.009",
+        "title": "Associations between loot box use, problematic gaming and gambling, and gambling-related cognitions.",
+        "authors": [
+          "Brooks GA",
+          "Clark L"
+        ],
+        "journal": "Addictive behaviors",
+        "year": "2019"
+      }
+    },
+    {
+      "id": "bsmas",
+      "name": "BSMAS (Bergen Social Media Addiction Scale, Andreassen et al. 2017 / Banyai et al. 2017)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        6,
+        30
+      ],
+      "polarity": "higher = greater addictive social media use across 6 Griffiths components over past year (1=Very rarely .. 5=Very often)",
+      "cutoffs": {
+        "at_risk": ">= 19 (Banyai et al. 2017, PLoS One, N=5,961 latent profile analysis)",
+        "high_risk_clinical": ">= 24 (stricter clinical threshold)"
+      },
+      "citation": {
+        "pmid": "27072491",
+        "doi": "10.1016/j.addbeh.2016.03.006",
+        "title": "The relationship between addictive use of social media, narcissism, and self-esteem: Findings from a large national survey.",
+        "authors": [
+          "Andreassen CS",
+          "Pallesen S",
+          "Griffiths MD"
+        ],
+        "journal": "Addictive behaviors",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "durel",
+      "name": "DUREL (Duke University Religion Index, Koenig & Bussing 2010)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        5,
+        27
+      ],
+      "polarity": "higher = greater religious involvement per separate subscale: ORA 1..6 (public attendance), NORA 1..6 (private prayer/study), IR 3..15 (intrinsic religiosity)",
+      "cutoffs": {
+        "subscales_only": "Koenig & Bussing (2010) EXPLICITLY PROHIBIT using a single composite total score; analyze ORA (1-6), NORA (1-6), and IR (3-15) separately."
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.3390/rel1010078",
+        "title": "The Duke University Religion Index (DUREL): A Five-Item Measure for Use in Epidemological Studies",
+        "authors": [
+          "Koenig Harold G.",
+          "Büssing Arndt"
+        ],
+        "journal": "Religions",
+        "year": "2010"
+      }
+    },
+    {
+      "id": "mds16",
+      "name": "MDS-16 (Maladaptive Daydreaming Scale, Somer et al. 2016 / Soffer-Dudek et al. 2020)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        100
+      ],
+      "polarity": "higher = greater severity of immersive maladaptive daydreaming (mean of 0..100% ratings across Yearning, Impairment, Kinesthesia, Music)",
+      "cutoffs": {
+        "probable_md": "mean >= 40 (Somer et al. 2016/2017 standard screening cutoff)",
+        "strict_clinical": "mean >= 50 (stricter specificity threshold in cross-cultural validations)"
+      },
+      "citation": {
+        "pmid": "26707384",
+        "doi": "10.1016/j.concog.2015.12.001",
+        "title": "Development and validation of the Maladaptive Daydreaming Scale (MDS).",
+        "authors": [
+          "Somer E",
+          "Lehrfeld J",
+          "Bigelsen J",
+          "Jopp DS"
+        ],
+        "journal": "Consciousness and cognition",
+        "year": "2016"
+      }
+    },
+    {
+      "id": "asrs_v11_part_a",
+      "name": "WHO ASRS v1.1 Part A (6-Item Adult ADHD Screener, Kessler et al. 2005)",
+      "domain": "C",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        6
+      ],
+      "polarity": "each item 0..4 (0=Never..4=Very often); shaded-box dichotomous score 0..6: items 1-3 positive at >= 2 (Sometimes+), items 4-6 positive at >= 3 (Often+)",
+      "cutoffs": {
+        "positive_screen": ">= 4 shaded boxes out of 6 (Kessler 2005: sensitivity 68.7%, specificity 99.5%, accuracy 97.9%, kappa 0.76)",
+        "subclinical_borderline": "== 3 shaded boxes (flagged for environmental decompensation review)",
+        "dsm5_differential": "Paired with DSM-5 Criterion B (childhood onset < 12 y) and Criterion C (impairment in >= 2 settings) to separate neurodevelopmental ADHD from acquired digital/sleep overload mimic"
+      },
+      "citation": {
+        "pmid": "15841682",
+        "doi": "10.1017/s0033291704002892",
+        "title": "The World Health Organization Adult ADHD Self-Report Scale (ASRS): a short screening scale for use in the general population.",
+        "authors": [
+          "Kessler RC",
+          "Adler L",
+          "Ames M",
+          "Demler O",
+          "Faraone S",
+          "Hiripi E",
+          "Howes MJ",
+          "Jin R",
+          "Secnik K",
+          "Spencer T",
+          "Ustun TB",
+          "Walters EE"
+        ],
+        "journal": "Psychological medicine",
+        "year": "2005"
+      }
+    },
+    {
+      "id": "gdt4",
+      "name": "WHO GDT (Gaming Disorder Test — ICD-11, Pontes et al. 2021)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        4,
+        20
+      ],
+      "polarity": "1-indexed 5-point Likert over past 12 months (1=Never, 2=Rarely, 3=Sometimes, 4=Often, 5=Very often); higher = greater ICD-11 Gaming Disorder severity",
+      "cutoffs": {
+        "icd11_probable": "all 4 items scored >= 4 (Often/Very often) per Pontes et al. 2021",
+        "elevated_continuous": "total_score >= 12 (operational risk flag for clinician review)"
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.1007/s11469-019-00088-z",
+        "title": "Measurement and Conceptualization of Gaming Disorder According to the World Health Organization Framework: the Development of the Gaming Disorder Test",
+        "authors": [
+          "Pontes H",
+          "Schivinski B",
+          "Sindermann C",
+          "Li M",
+          "Becker B",
+          "Zhou M",
+          "Montag C"
+        ],
+        "journal": "International Journal of Mental Health and Addiction",
+        "year": "2021"
+      }
+    },
+    {
+      "id": "gats_tobacco",
+      "name": "WHO/CDC GATS (Global Adult Tobacco Survey — Initiation, Pattern, Economics & Quit Module)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        4
+      ],
+      "polarity": "structured WHO/CDC public-domain tobacco surveillance descriptors (no pathological total sum; stratified clinical & economic burden indicators)",
+      "cutoffs": {
+        "hardened_smoker_risk": "daily use + no quit attempt in 12m + high dependence (HSI >= 4) per GATS LMIC framework",
+        "financial_burden_flag": "monthly tobacco expenditure >= high share of budget"
+      },
+      "citation": {
+        "pmid": "22901888",
+        "doi": "10.1016/S0140-6736(12)61085-X",
+        "title": "Tobacco use in 3 billion individuals from 16 countries: an analysis of nationally representative cross-sectional household surveys.",
+        "authors": [
+          "Giovino GA",
+          "Mirza SA",
+          "Samet JM",
+          "Gupta PC",
+          "Jarvis MJ",
+          "Bhala N",
+          "Peto R",
+          "Zatonski W",
+          "Hsia J",
+          "Morton J",
+          "Palipudi KM",
+          "Asma S"
+        ],
+        "journal": "Lancet (London, England)",
+        "year": "2012"
+      }
+    },
+    {
+      "id": "dfs_flourishing",
+      "name": "DFS (Digital Flourishing Scale, Janicke-Bowles et al. 2023)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        1,
+        5
+      ],
+      "polarity": "higher = greater positive SDT-grounded digital flourishing (autonomy, competence, relatedness); counters Berkson's bias in purely pathological digital scales",
+      "cutoffs": {
+        "continuous_positive_axis": "mean 1..5 per subscale; in NeuroCompass Stage 3 anchored objectively via offline outcomes (dsct_offline_flourishing) to guard against self-report rationalization"
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.1007/s10902-023-00619-5",
+        "title": "Digital Flourishing: Conceptualizing and Assessing Positive Perceptions of Mediated Social Interactions",
+        "authors": [
+          "Janicke-Bowles S",
+          "Buckley T",
+          "Rey R",
+          "Wozniak T",
+          "Meier A",
+          "Lomanowska A"
+        ],
+        "journal": "Journal of Happiness Studies",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "scam_susceptibility_boyle",
+      "name": "Scam Susceptibility / Scam Awareness Scale (James, Boyle & Bennett 2014; Boyle et al. 2019, Rush MAP)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        1,
+        7
+      ],
+      "polarity": "higher susceptibility = greater vulnerability to telephone/social-engineering financial exploitation; validated neurocognitive marker of executive decline, MCI, loneliness, and acute trauma risk",
+      "cutoffs": {
+        "acute_trauma_safety": "fraud loss >= 50% or > 100% annual income triggers immediate Tier-A PHQ-9 (item 9 safety) + clinician high-severity alert"
+      },
+      "citation": {
+        "pmid": "30986826",
+        "doi": "10.7326/M18-2711",
+        "title": "Scam Awareness Related to Incident Alzheimer Dementia and Mild Cognitive Impairment: A Prospective Cohort Study.",
+        "authors": [
+          "Boyle PA",
+          "Yu L",
+          "Schneider JA",
+          "Wilson RS",
+          "Bennett DA"
+        ],
+        "journal": "Annals of internal medicine",
+        "year": "2019"
+      }
+    },
+    {
+      "id": "peg3",
+      "name": "PEG-3 (Pain, Enjoyment of Life and General Activity Scale, Krebs et al. 2009)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        10
+      ],
+      "polarity": "higher = greater pain intensity & functional interference (mean of 3 items 0..10)",
+      "cutoffs": {
+        "moderate_burden": "mean >= 4.0",
+        "severe_burden": "mean >= 7.0"
+      },
+      "citation": {
+        "pmid": "19418100",
+        "doi": "10.1007/s11606-009-0981-1",
+        "title": "Development and initial validation of the PEG, a three-item scale assessing pain intensity and interference.",
+        "authors": [
+          "Krebs EE",
+          "Lorenz KA",
+          "Bair MJ",
+          "Damush TM",
+          "Wu J",
+          "Sutherland JM",
+          "Asch SM",
+          "Kroenke K"
+        ],
+        "journal": "Journal of general internal medicine",
+        "year": "2009"
+      }
+    },
+    {
+      "id": "csi9",
+      "name": "CSI-9 (Central Sensitization Inventory — 9-Item Short Form, Nishigami et al. 2018)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "cc_by_4_0",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        36
+      ],
+      "polarity": "higher = greater central sensitization symptom load (0=Never .. 4=Always, 9 items)",
+      "cutoffs": {
+        "subclinical": "0..10",
+        "mild": "11..19",
+        "clinically_significant_cs": ">= 20 (optimal cutoff vs CSI-25 >= 40, Nishigami et al. 2018)",
+        "severe_cs": ">= 24"
+      },
+      "citation": {
+        "pmid": "29975754",
+        "doi": "10.1371/journal.pone.0200152",
+        "title": "Development and psychometric properties of short form of central sensitization inventory in participants with musculoskeletal pain: A cross-sectional study.",
+        "authors": [
+          "Nishigami T",
+          "Tanaka K",
+          "Mibu A",
+          "Manfuku M",
+          "Yono S",
+          "Tanabe A"
+        ],
+        "journal": "PloS one",
+        "year": "2018"
+      }
+    },
+    {
+      "id": "cmq5",
+      "name": "CMQ-5 (Conspiracy Mentality Questionnaire, Bruder et al. 2013)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "cc_by",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        20
+      ],
+      "polarity": "higher = stronger generic predisposition toward conspiratorial explanations (5 items, adapted 0..4 Likert here)",
+      "cutoffs": {
+        "elevated_conspiracy_mentality": ">= 13 / 20 (mean >= 2.6 on 0..4)"
+      },
+      "citation": {
+        "pmid": "23641227",
+        "doi": "10.3389/fpsyg.2013.00225",
+        "title": "Measuring individual differences in generic beliefs in conspiracy theories across cultures: conspiracy mentality questionnaire.",
+        "authors": [
+          "Bruder M",
+          "Haffke P",
+          "Neave N",
+          "Nouripanah N",
+          "Imhoff R"
+        ],
+        "journal": "Frontiers in psychology",
+        "year": "2013"
+      }
+    },
+    {
+      "id": "medical_conspiracy_oliver",
+      "name": "Medical Conspiracy Theories Framework (Oliver & Wood 2014, JAMA Internal Medicine)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "higher = stronger medical conspiracy endorsement linked to avoidance of evidence-based care & preference for unproven alternative treatments",
+      "cutoffs": {
+        "medical_nonadherence_risk": "ehm_treatment_nonadherence >= 2 triggers clinician high-severity alliance flag"
+      },
+      "citation": {
+        "pmid": "24638266",
+        "doi": "10.1001/jamainternmed.2014.190",
+        "title": "Medical conspiracy theories and health behaviors in the United States.",
+        "authors": [
+          "Oliver JE",
+          "Wood T"
+        ],
+        "journal": "JAMA internal medicine",
+        "year": "2014"
+      }
+    },
+    {
+      "id": "etmcq",
+      "name": "ETMCQ (Epistemic Trust, Mistrust and Credulity Questionnaire, Campbell & Fonagy et al. 2021)",
+      "domain": "R",
+      "status": "reference_canon",
+      "license": "cc_by_4_0",
+      "public_distribution_allowed": true,
+      "score_range": [
+        15,
+        105
+      ],
+      "polarity": "3 separate orthogonal factors: Trust (adaptive) vs Mistrust (medical avoidance) vs Credulity (vulnerability to influencers, esoteric gurus & scams)",
+      "cutoffs": {
+        "three_factor_structure": "NEVER collapse Trust, Mistrust and Credulity into one total score"
+      },
+      "citation": {
+        "pmid": "33861805",
+        "doi": "10.1371/journal.pone.0250264",
+        "title": "Development and validation of a self-report measure of epistemic trust.",
+        "authors": [
+          "Campbell C",
+          "Tanzer M",
+          "Saunders R",
+          "Booker T",
+          "Allison E",
+          "Li E",
+          "O'Dowda C",
+          "Luyten P",
+          "Fonagy P"
+        ],
+        "journal": "PloS one",
+        "year": "2021"
+      }
+    },
+    {
+      "id": "css12",
+      "name": "CSS-12 (Cyberchondria Severity Scale — 12-Item Short Form, McElroy et al. 2019)",
+      "domain": "A",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        12,
+        60
+      ],
+      "polarity": "higher = more severe anxiety-driven compulsive online health searching",
+      "cutoffs": {
+        "clinical_link": "Anxiety-driven health video/symptom searching escalates GAD-7 & unnecessary commercial lab panels"
+      },
+      "citation": {
+        "pmid": "31013440",
+        "doi": "10.1089/cyber.2018.0624",
+        "title": "The CSS-12: Development and Validation of a Short-Form Version of the Cyberchondria Severity Scale.",
+        "authors": [
+          "McElroy E",
+          "Kearney M",
+          "Touhey J",
+          "Evans J",
+          "Cooke Y",
+          "Shevlin M"
+        ],
+        "journal": "Cyberpsychology, behavior and social networking",
+        "year": "2019"
+      }
+    },
+    {
+      "id": "eheals",
+      "name": "eHEALS (eHealth Literacy Scale, Norman & Skinner 2006, JMIR)",
+      "domain": "R",
+      "status": "reference_canon",
+      "license": "cc_by",
+      "public_distribution_allowed": true,
+      "score_range": [
+        8,
+        40
+      ],
+      "polarity": "higher = stronger perceived ability to locate & critically evaluate quality of online health information",
+      "cutoffs": {
+        "credential_check_anchor": "ehm_yt_doctor_creds operationalizes objective verification of MD license/clinical practice vs white-coat/subscriber-count heuristics"
+      },
+      "citation": {
+        "pmid": "17213046",
+        "doi": "10.2196/jmir.8.4.e27",
+        "title": "eHEALS: The eHealth Literacy Scale.",
+        "authors": [
+          "Norman CD",
+          "Skinner HA"
+        ],
+        "journal": "Journal of medical Internet research",
+        "year": "2006"
+      }
+    },
+    {
+      "id": "visual_snow_puledda",
+      "name": "Visual Snow Syndrome Diagnostic Criteria (Puledda, Schankin & Goadsby 2020, Neurology; ICHD-3 A1.4.6)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "persistent pan-field dynamic static (>=3 months) + >=2 additional visual symptoms (palinopsia, enhanced entoptic phenomena, photophobia, nyctalopia); distinct from 5-60 min migraine aura",
+      "cutoffs": {
+        "vss_suspect": "aura_visual_snow == 3 (persistent TV static >=3 mo + additional visual symptoms)"
+      },
+      "citation": {
+        "pmid": "31941797",
+        "doi": "10.1212/WNL.0000000000008909",
+        "title": "Visual snow syndrome: A clinical and phenotypical description of 1,100 cases.",
+        "authors": [
+          "Puledda F",
+          "Schankin C",
+          "Goadsby PJ"
+        ],
+        "journal": "Neurology",
+        "year": "2020"
+      }
+    },
+    {
+      "id": "aura_occipital_epilepsy_panayiotopoulos",
+      "name": "Migraine Aura vs Occipital / Focal Epilepsy Differential (Panayiotopoulos 1999, JNNP; ILAE 2017)",
+      "domain": "P",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        4
+      ],
+      "polarity": "abrupt-onset brief (<2-3 min) colorful circular visual hallucinations, rising epigastric wave, déjà vu, olfactory aura, staring/amnesia, hemiplegia or monocular curtain = high-severity neurology/epilepsy/TIA red flag",
+      "cutoffs": {
+        "epilepsy_or_tia_red_flag": "abrupt seconds-to-3min onset, colorful circular balls, temporal epilepsy symptoms, hemiplegia, monocular curtain, or aura >60 min triggers severity=high clinician alert"
+      },
+      "citation": {
+        "pmid": "10201433",
+        "doi": "10.1136/jnnp.66.4.536",
+        "title": "Elementary visual hallucinations, blindness, and headache in idiopathic occipital epilepsy: differentiation from migraine.",
+        "authors": [
+          "Panayiotopoulos CP"
+        ],
+        "journal": "Journal of neurology, neurosurgery, and psychiatry",
+        "year": "1999"
+      }
+    },
+    {
+      "id": "pediatric_anesthesia_mask",
+      "name": "Pediatric Multiple General Anesthesia Neurodevelopment (MASK Study, Warner et al. 2018, Anesthesiology)",
+      "domain": "C",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "single brief GA generally spares general IQ, whereas multiple GA exposures (>=2) or prolonged (>3h) GA in early childhood (<3-6y) associate with processing speed, fine motor, and attention/behavior deficits",
+      "cutoffs": {
+        "pediatric_multi_ga_confounder": "pediatric_ga_count == 2 and pediatric_ga_age_window in ('under_3y', 'age_3_6y')"
+      },
+      "citation": {
+        "pmid": "29672337",
+        "doi": "10.1097/ALN.0000000000002232",
+        "title": "Neuropsychological and Behavioral Outcomes after Exposure of Young Children to Procedures Requiring General Anesthesia: The Mayo Anesthesia Safety in Kids (MASK) Study.",
+        "authors": [
+          "Warner DO",
+          "Zaccariello MJ",
+          "Katusic SK",
+          "Schroeder DR",
+          "Hanson AC",
+          "Schulte PJ",
+          "Buenvenida SL",
+          "Gleich SJ",
+          "Wilder RT",
+          "Sprung J",
+          "Hu D",
+          "Voigt RG",
+          "Paule MG",
+          "Chelonis JJ",
+          "Flick RP"
+        ],
+        "journal": "Anesthesiology",
+        "year": "2018"
+      }
+    },
+    {
+      "id": "switched_handedness_siebner",
+      "name": "Forced Handedness Switching & Premotor Reorganization (Siebner et al. 2002, J Neurosci)",
+      "domain": "M",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "forced left-to-right hand retraining produces lifelong premotor/parietal reorganization and childhood dextrastress markers (enuresis, stuttering/tics, dysgraphia, early school maladaptation)",
+      "cutoffs": {
+        "dextrastress_flag": "lat_retrained_childhood == 'yes' and lat_dextrastress_symptoms >= 1 (or severe >= 2)"
+      },
+      "citation": {
+        "pmid": "11923446",
+        "doi": "10.1523/JNEUROSCI.22-07-02816.2002",
+        "title": "Long-term consequences of switching handedness: a positron emission tomography study on handwriting in \"converted\" left-handers.",
+        "authors": [
+          "Siebner HR",
+          "Limmer C",
+          "Peinemann A",
+          "Drzezga A",
+          "Bloem BR",
+          "Schwaiger M",
+          "Conrad B"
+        ],
+        "journal": "The Journal of neuroscience : the official journal of the Society for Neuroscience",
+        "year": "2002"
+      }
+    },
+    {
+      "id": "unsecured_debt_richardson",
+      "name": "Unsecured Debt & Mental Health / Suicide Meta-Analysis (Richardson, Elliott & Roberts 2013, 65 studies)",
+      "domain": "R",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": [
+        0,
+        3
+      ],
+      "polarity": "payday/MFO debt spiral or active bailiff/account garnishment associates with depression (OR 2.77), neurotic disorder (OR 3.21), drug dependence (OR 8.57), and suicide attempt/completion (OR 5.76-7.90)",
+      "cutoffs": {
+        "severe_debt_mfo_bailiff_safety_risk": "fin_mfo_payday_spiral >= 2 OR fin_bailiff_card_freeze >= 2 escalates PHQ-9 (item 9 safety) to Tier A + clinician severity=high alert + BBGS/substances screen"
+      },
+      "citation": {
+        "pmid": "24121465",
+        "doi": "10.1016/j.cpr.2013.08.009",
+        "title": "The relationship between personal unsecured debt and mental and physical health: a systematic review and meta-analysis.",
+        "authors": [
+          "Richardson T",
+          "Elliott P",
+          "Roberts R"
+        ],
+        "journal": "Clinical psychology review",
+        "year": "2013"
+      }
+    },
+    {
+      "id": "eai6_exercise_addiction",
+      "name": "Exercise Addiction Inventory (EAI-6)",
+      "domain": "R (Exercise Addiction / Compulsive Fitness)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "6..30 (Likert 1..5)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "asymptomatic": "6-12",
+        "symptomatic": "13-23",
+        "at_risk_exercise_addiction": ">=24"
+      },
+      "citation": {
+        "pmid": "15911594",
+        "doi": "10.1136/bjsm.2004.017020",
+        "title": "The exercise addiction inventory: a quick and easy screening tool for health practitioners.",
+        "authors": [
+          "G",
+          "r",
+          "i",
+          "f",
+          "f",
+          "i",
+          "t",
+          "h",
+          "s",
+          " ",
+          "M",
+          "D",
+          ",",
+          " ",
+          "S",
+          "z",
+          "a",
+          "b",
+          "o",
+          " ",
+          "A",
+          ",",
+          " ",
+          "T",
+          "e",
+          "r",
+          "r",
+          "y",
+          " ",
+          "A"
+        ],
+        "journal": "British journal of sports medicine",
+        "year": "2005"
+      }
+    },
+    {
+      "id": "orthosomnia_baron2017",
+      "name": "Orthosomnia (Tracker-Induced Perfectionistic Sleep Anxiety, Baron et al., 2017)",
+      "domain": "S / R (Wearable Biohacking & Sleep Confounder)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Behavioral anchor 0..3 inside Chita-OrthoBio-6",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "orthosomnia_flag": ">=2 (daily bioimpedance/tracker obsession impairing sleep/mood)"
+      },
+      "citation": {
+        "pmid": "27855740",
+        "doi": "10.5664/jcsm.6472",
+        "title": "Orthosomnia: Are Some Patients Taking the Quantified Self Too Far?",
+        "authors": [
+          "B",
+          "a",
+          "r",
+          "o",
+          "n",
+          " ",
+          "K",
+          "G",
+          ",",
+          " ",
+          "A",
+          "b",
+          "b",
+          "o",
+          "t",
+          "t",
+          " ",
+          "S",
+          ",",
+          " ",
+          "J",
+          "a",
+          "o",
+          " ",
+          "N",
+          ",",
+          " ",
+          "M",
+          "a",
+          "n",
+          "a",
+          "l",
+          "o",
+          " ",
+          "N",
+          ",",
+          " ",
+          "M",
+          "u",
+          "l",
+          "l",
+          "e",
+          "n",
+          " ",
+          "R"
+        ],
+        "journal": "Journal of clinical sleep medicine : JCSM : official publication of the American Academy of Sleep Medicine",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "ioc_reds_2023",
+      "name": "IOC Consensus Statement on Relative Energy Deficiency in Sport (RED-S, Mountjoy et al., 2023)",
+      "domain": "P / F / R (Energy Deficiency, Overtraining & Migraine A3/A1 Confounder)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Behavioral anchor 0..3 inside Chita-OrthoBio-6",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "reds_injury_risk": "==3 (training/racing through injury, pain, illness, or energy-deficiency signs)"
+      },
+      "citation": {
+        "pmid": "37752011",
+        "doi": "10.1136/bjsports-2023-106994",
+        "title": "2023 International Olympic Committee's (IOC) consensus statement on Relative Energy Deficiency in Sport (REDs).",
+        "authors": [
+          "M",
+          "o",
+          "u",
+          "n",
+          "t",
+          "j",
+          "o",
+          "y",
+          " ",
+          "M",
+          ",",
+          " ",
+          "A",
+          "c",
+          "k",
+          "e",
+          "r",
+          "m",
+          "a",
+          "n",
+          " ",
+          "K",
+          "E",
+          ",",
+          " ",
+          "B",
+          "a",
+          "i",
+          "l",
+          "e",
+          "y",
+          " ",
+          "D",
+          "M",
+          ",",
+          " ",
+          "B",
+          "u",
+          "r",
+          "k",
+          "e",
+          " ",
+          "L",
+          "M",
+          ",",
+          " ",
+          "C",
+          "o",
+          "n",
+          "s",
+          "t",
+          "a",
+          "n",
+          "t",
+          "i",
+          "n",
+          "i",
+          " ",
+          "N",
+          ",",
+          " ",
+          "H",
+          "a",
+          "c",
+          "k",
+          "n",
+          "e",
+          "y",
+          " ",
+          "A",
+          "C",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "British journal of sports medicine",
+        "year": "2023"
+      }
+    },
+    {
+      "id": "dcq_dysmorphic_concern",
+      "name": "Dysmorphic Concern Questionnaire (DCQ, Oosthuizen et al., 1998)",
+      "domain": "A / R (Appearance & Bodily Vulnerability Distress)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "0..21 (adapted appearance/alopecia/height distress anchor 0..3 in Chita-RSD-6)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "high_dysmorphic_concern": ">=9 on full DCQ / >=2 on daily distress anchor"
+      },
+      "citation": {
+        "pmid": "9565194",
+        "doi": "10.3109/00048679809062719",
+        "title": "Dysmorphic concern: prevalence and associations with clinical variables.",
+        "authors": [
+          "O",
+          "o",
+          "s",
+          "t",
+          "h",
+          "u",
+          "i",
+          "z",
+          "e",
+          "n",
+          " ",
+          "P",
+          ",",
+          " ",
+          "L",
+          "a",
+          "m",
+          "b",
+          "e",
+          "r",
+          "t",
+          " ",
+          "T",
+          ",",
+          " ",
+          "C",
+          "a",
+          "s",
+          "t",
+          "l",
+          "e",
+          " ",
+          "D",
+          "J"
+        ],
+        "journal": "The Australian and New Zealand journal of psychiatry",
+        "year": "1998"
+      }
+    },
+    {
+      "id": "rsq_rejection_sensitivity",
+      "name": "Rejection Sensitivity Model & Questionnaire (RSQ, Downey & Feldman, 1996)",
+      "domain": "A / R (Interpersonal Rejection Sensitivity & Relational Fatalism)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Dimensional expectation x concern (anchored 0..3 in Chita-RSD-6)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "high_rejection_fatalism": ">=2 (cynical market/fatalism view or total withdrawal)"
+      },
+      "citation": {
+        "pmid": "8667172",
+        "doi": "10.1037//0022-3514.70.6.1327",
+        "title": "Implications of rejection sensitivity for intimate relationships.",
+        "authors": [
+          "D",
+          "o",
+          "w",
+          "n",
+          "e",
+          "y",
+          " ",
+          "G",
+          ",",
+          " ",
+          "F",
+          "e",
+          "l",
+          "d",
+          "m",
+          "a",
+          "n",
+          " ",
+          "S",
+          "I"
+        ],
+        "journal": "Journal of personality and social psychology",
+        "year": "1996"
+      }
+    },
+    {
+      "id": "snnoop10_red_flags",
+      "name": "SNNOOP10 Red Flags for Secondary Headaches (Do et al., 2019, Neurology)",
+      "domain": "P (Secondary Headache Safety / Red Flags + TBI + BP)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Binary/ordinal red-flag screen (any acute SNNOOP10 flag -> urgent in-person neuro evaluation)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "snnoop10_urgent_flag": "any acute flag >=1 (thunderclap, systemic/fever/cancer, neuro deficit/new>50y, positional/Valsalva, pregnancy/postpartum, eye/jaw)"
+      },
+      "citation": {
+        "pmid": "30587518",
+        "doi": "10.1212/WNL.0000000000006697",
+        "title": "Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list.",
+        "authors": [
+          "D",
+          "o",
+          " ",
+          "T",
+          "P",
+          ",",
+          " ",
+          "R",
+          "e",
+          "m",
+          "m",
+          "e",
+          "r",
+          "s",
+          " ",
+          "A",
+          ",",
+          " ",
+          "S",
+          "c",
+          "h",
+          "y",
+          "t",
+          "z",
+          " ",
+          "H",
+          "W",
+          ",",
+          " ",
+          "S",
+          "c",
+          "h",
+          "a",
+          "n",
+          "k",
+          "i",
+          "n",
+          " ",
+          "C",
+          ",",
+          " ",
+          "N",
+          "e",
+          "l",
+          "s",
+          "o",
+          "n",
+          " ",
+          "S",
+          "E",
+          ",",
+          " ",
+          "O",
+          "b",
+          "e",
+          "r",
+          "m",
+          "a",
+          "n",
+          "n",
+          " ",
+          "M",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "Neurology",
+        "year": "2019"
+      }
+    },
+    {
+      "id": "ehf_esc_hormonal_migraine",
+      "name": "EHF/ESC Consensus on Hormonal Contraceptives & Stroke Risk in Migraine (Sacco et al., 2017)",
+      "domain": "P / F (Female Hormonal Axis, Menstrual Migraine, COC+Aura Stroke Risk, Pregnancy)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "0..3 with not_applicable option for males / non-reproductive users",
+      "polarity": "categorical_safety",
+      "cutoffs": {
+        "coc_aura_stroke_risk": "horm_coc_estrogen == 3 (estrogen COC/HRT with migraine aura)",
+        "pregnancy_lactation_flag": "horm_pregnancy_lactation in (2, 3)"
+      },
+      "citation": {
+        "pmid": "29086160",
+        "doi": "10.1186/s10194-017-0815-1",
+        "title": "Hormonal contraceptives and risk of ischemic stroke in women with migraine: a consensus statement from the European Headache Federation (EHF) and the European Society of Contraception and Reproductive Health (ESC).",
+        "authors": [
+          "S",
+          "a",
+          "c",
+          "c",
+          "o",
+          " ",
+          "S",
+          ",",
+          " ",
+          "M",
+          "e",
+          "r",
+          "k",
+          "i",
+          "-",
+          "F",
+          "e",
+          "l",
+          "d",
+          " ",
+          "G",
+          "S",
+          ",",
+          " ",
+          "Æ",
+          "g",
+          "i",
+          "d",
+          "i",
+          "u",
+          "s",
+          " ",
+          "K",
+          "L",
+          ",",
+          " ",
+          "B",
+          "i",
+          "t",
+          "z",
+          "e",
+          "r",
+          " ",
+          "J",
+          ",",
+          " ",
+          "C",
+          "a",
+          "n",
+          "o",
+          "n",
+          "i",
+          "c",
+          "o",
+          " ",
+          "M",
+          ",",
+          " ",
+          "K",
+          "u",
+          "r",
+          "t",
+          "h",
+          " ",
+          "T",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "The journal of headache and pain",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "stop_bang_osa",
+      "name": "STOP-Bang Obstructive Sleep Apnea Screen (Chung et al., 2008, Anesthesiology)",
+      "domain": "S / P / C (OSA, Bruxism/TMJ & Restless Legs Confounders)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "STOP-Bang self-report 0..6 (cutoff >=3 or witnessed apnea) + bruxism (0..2) + RLS (0..2)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "stop_bang_high_risk": "score >= 3 or witnessed_apnea == 1"
+      },
+      "citation": {
+        "pmid": "18431116",
+        "doi": "10.1097/ALN.0b013e31816d83e4",
+        "title": "STOP questionnaire: a tool to screen patients for obstructive sleep apnea.",
+        "authors": [
+          "C",
+          "h",
+          "u",
+          "n",
+          "g",
+          " ",
+          "F",
+          ",",
+          " ",
+          "Y",
+          "e",
+          "g",
+          "n",
+          "e",
+          "s",
+          "w",
+          "a",
+          "r",
+          "a",
+          "n",
+          " ",
+          "B",
+          ",",
+          " ",
+          "L",
+          "i",
+          "a",
+          "o",
+          " ",
+          "P",
+          ",",
+          " ",
+          "C",
+          "h",
+          "u",
+          "n",
+          "g",
+          " ",
+          "S",
+          "A",
+          ",",
+          " ",
+          "V",
+          "a",
+          "i",
+          "r",
+          "a",
+          "v",
+          "a",
+          "n",
+          "a",
+          "t",
+          "h",
+          "a",
+          "n",
+          " ",
+          "S",
+          ",",
+          " ",
+          "I",
+          "s",
+          "l",
+          "a",
+          "m",
+          " ",
+          "S",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "Anesthesiology",
+        "year": "2008"
+      }
+    },
+    {
+      "id": "pc_ptsd_5",
+      "name": "Primary Care PTSD Screen for DSM-5 (PC-PTSD-5, Prins et al., 2016, US VA Public Domain)",
+      "domain": "A (Trauma & PTSD Screening)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "0..5 yes/no past-month items (prefer_not_to_say supported)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "ptsd_positive": ">=3 (Prins et al. 2016 optimal cutoff)"
+      },
+      "citation": {
+        "pmid": "27170304",
+        "doi": "10.1007/s11606-016-3703-5",
+        "title": "The Primary Care PTSD Screen for DSM-5 (PC-PTSD-5): Development and Evaluation Within a Veteran Primary Care Sample.",
+        "authors": [
+          "P",
+          "r",
+          "i",
+          "n",
+          "s",
+          " ",
+          "A",
+          ",",
+          " ",
+          "B",
+          "o",
+          "v",
+          "i",
+          "n",
+          " ",
+          "M",
+          "J",
+          ",",
+          " ",
+          "S",
+          "m",
+          "o",
+          "l",
+          "e",
+          "n",
+          "s",
+          "k",
+          "i",
+          " ",
+          "D",
+          "J",
+          ",",
+          " ",
+          "M",
+          "a",
+          "r",
+          "x",
+          " ",
+          "B",
+          "P",
+          ",",
+          " ",
+          "K",
+          "i",
+          "m",
+          "e",
+          "r",
+          "l",
+          "i",
+          "n",
+          "g",
+          " ",
+          "R",
+          ",",
+          " ",
+          "J",
+          "e",
+          "n",
+          "k",
+          "i",
+          "n",
+          "s",
+          "-",
+          "G",
+          "u",
+          "a",
+          "r",
+          "n",
+          "i",
+          "e",
+          "r",
+          "i",
+          " ",
+          "M",
+          "A",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "Journal of general internal medicine",
+        "year": "2016"
+      }
+    },
+    {
+      "id": "ace_felitti1998",
+      "name": "Adverse Childhood Experiences Framework (ACE Study, Felitti et al., 1998)",
+      "domain": "A / P / R (Developmental Adversity Shared Root)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Non-retraumatizing brief 0..3 anchor with prefer_not_to_say opt-out",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "ace_elevated_flag": ">=2"
+      },
+      "citation": {
+        "pmid": "9635069",
+        "doi": "10.1016/s0749-3797(98)00017-8",
+        "title": "Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults. The Adverse Childhood Experiences (ACE) Study.",
+        "authors": [
+          "F",
+          "e",
+          "l",
+          "i",
+          "t",
+          "t",
+          "i",
+          " ",
+          "V",
+          "J",
+          ",",
+          " ",
+          "A",
+          "n",
+          "d",
+          "a",
+          " ",
+          "R",
+          "F",
+          ",",
+          " ",
+          "N",
+          "o",
+          "r",
+          "d",
+          "e",
+          "n",
+          "b",
+          "e",
+          "r",
+          "g",
+          " ",
+          "D",
+          ",",
+          " ",
+          "W",
+          "i",
+          "l",
+          "l",
+          "i",
+          "a",
+          "m",
+          "s",
+          "o",
+          "n",
+          " ",
+          "D",
+          "F",
+          ",",
+          " ",
+          "S",
+          "p",
+          "i",
+          "t",
+          "z",
+          " ",
+          "A",
+          "M",
+          ",",
+          " ",
+          "E",
+          "d",
+          "w",
+          "a",
+          "r",
+          "d",
+          "s",
+          " ",
+          "V",
+          " ",
+          "e",
+          "t",
+          " ",
+          "a",
+          "l",
+          "."
+        ],
+        "journal": "American journal of preventive medicine",
+        "year": "1998"
+      }
+    },
+    {
+      "id": "brs6_resilience",
+      "name": "Brief Resilience Scale (BRS-6, Smith et al., 2008, Int J Behav Med)",
+      "domain": "Protective Factor (Psychological Resilience)",
+      "status": "reference_canon",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Mean 1.0..5.0 (Likert 1..5; items 2, 4, 6 reverse-scored as 6 - x)",
+      "polarity": "higher_is_better_with_reverse_items",
+      "cutoffs": {
+        "low_resilience": "<3.00",
+        "normal_resilience": "3.00-4.30",
+        "high_resilience_protective": ">4.30"
+      },
+      "citation": {
+        "pmid": "18696313",
+        "doi": "10.1080/10705500802222972",
+        "title": "The brief resilience scale: assessing the ability to bounce back.",
+        "authors": [
+          "S",
+          "m",
+          "i",
+          "t",
+          "h",
+          " ",
+          "B",
+          "W",
+          ",",
+          " ",
+          "D",
+          "a",
+          "l",
+          "e",
+          "n",
+          " ",
+          "J",
+          ",",
+          " ",
+          "W",
+          "i",
+          "g",
+          "g",
+          "i",
+          "n",
+          "s",
+          " ",
+          "K",
+          ",",
+          " ",
+          "T",
+          "o",
+          "o",
+          "l",
+          "e",
+          "y",
+          " ",
+          "E",
+          ",",
+          " ",
+          "C",
+          "h",
+          "r",
+          "i",
+          "s",
+          "t",
+          "o",
+          "p",
+          "h",
+          "e",
+          "r",
+          " ",
+          "P",
+          ",",
+          " ",
+          "B",
+          "e",
+          "r",
+          "n",
+          "a",
+          "r",
+          "d",
+          " ",
+          "J"
+        ],
+        "journal": "International journal of behavioral medicine",
+        "year": "2008"
+      }
+    },
+    {
+      "id": "prapare_sdoh",
+      "name": "PRAPARE (Protocol for Responding to and Assessing Patient Assets, Risks, and Experiences)",
+      "domain": "S (Social Determinants of Health & Non-PII Structural Context)",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Categorical SDoH clusters (education, household, caregiving, housing stability, material security)",
+      "polarity": "higher_strain_is_worse",
+      "cutoffs": {
+        "housing_strain": "rent_precarious or unstable_shelter",
+        "caregiver_load": ">=2 (5-20+ h/week caregiving)"
+      },
+      "citation": {
+        "pmid": "39764771",
+        "doi": "10.1002/nur.22440",
+        "title": "Psychometric Testing of the Protocol for Responding to and Assessing Patient Assets, Risks, and Experiences (PRAPARE) in Patients With Heart Failure and Coronary Heart Disease.",
+        "authors": [
+          "Thapa A",
+          "Rayens MK",
+          "Chung ML",
+          "Biddle MJ",
+          "Wu JR",
+          "Lin CY",
+          "Kang J",
+          "Moser DK"
+        ],
+        "journal": "Research in nursing & health",
+        "year": "2025"
+      }
+    },
+    {
+      "id": "eu_silc_msd13",
+      "name": "EU-SILC Material and Social Deprivation Indicator (MSD-13, Guio et al., 2017)",
+      "domain": "S (Material Deprivation & Household Resilience)",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "0..10 composite material deprivation index in social_sdoh_ses (appliance replacement, income tier, savings buffer, debt ratio, housing/shocks)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "high_material_deprivation": ">=5 on sdoh_material_deprivation_score (0..10)"
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.2785/33408",
+        "title": "Revising the EU material deprivation variables: 2017 edition.",
+        "authors": [
+          "Guio AC",
+          "Gordon D",
+          "Nájera Catalán HE",
+          "Pomati M"
+        ],
+        "journal": "Publications Office of the European Union (Eurostat Statistical Working Papers)",
+        "year": "2017"
+      }
+    },
+    {
+      "id": "macarthur_sss",
+      "name": "MacArthur Scale of Subjective Social Status (Adler et al., 2000)",
+      "domain": "S (Subjective Socioeconomic Status Ladder)",
+      "status": "active_v2",
+      "license": "public_domain",
+      "public_distribution_allowed": true,
+      "score_range": "1..10 ladder rungs (1=lowest, 10=highest) + prefer_not_to_say",
+      "polarity": "higher_is_better",
+      "cutoffs": {
+        "protective_buffer_threshold": ">=6 rung (paired with low deprivation and stable savings)"
+      },
+      "citation": {
+        "pmid": "11129362",
+        "doi": "10.1037/0278-6133.19.6.586",
+        "title": "Relationship of subjective and objective social status with psychological and physiological functioning: preliminary data in healthy white women.",
+        "authors": [
+          "Adler NE",
+          "Epel ES",
+          "Castellazzo G",
+          "Ickovics JR"
+        ],
+        "journal": "Health psychology : official journal of the Division of Health Psychology, American Psychological Association",
+        "year": "2000"
+      }
+    },
+    {
+      "id": "jis4_job_insecurity",
+      "name": "Job Insecurity Scale (JIS-4, Vander Elst, De Witte & De Cuyper, 2014)",
+      "domain": "S (Occupational / Income Precarity)",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "0..3 single-item occupational precarity anchor in social_sdoh_ses (0=stable .. 3=high risk/anxiety)",
+      "polarity": "higher_is_worse",
+      "cutoffs": {
+        "precarity_risk": ">=2 (tangible risk or high anxiety of job/income loss)"
+      },
+      "citation": {
+        "pmid": null,
+        "doi": "10.1080/1359432X.2012.745989",
+        "title": "The Job Insecurity Scale: A psychometric evaluation across five European countries",
+        "authors": [
+          "Vander Elst T",
+          "De Witte H",
+          "De Cuyper N"
+        ],
+        "journal": "European Journal of Work and Organizational Psychology",
+        "year": "2014"
+      }
+    },
+    {
+      "id": "rlms_hse_panel",
+      "name": "RLMS-HSE Panel Stratification Anchor (Kozyreva, Kosolapov & Popkin, 2016)",
+      "domain": "S (Regional Settlement, Education & Income-Shock Stratification)",
+      "status": "active_v2",
+      "license": "open_academic",
+      "public_distribution_allowed": true,
+      "score_range": "Non-PII settlement type, education tier, subjective purchasing power, and 12-month economic shocks",
+      "polarity": "categorical_and_strain",
+      "cutoffs": {
+        "adverse_shock_strain": "arrears_utilities_rent or skipped_care_or_meds or >=2 shocks"
+      },
+      "citation": {
+        "pmid": "26874929",
+        "doi": "10.1093/ije/dyv357",
+        "title": "Data Resource Profile: The Russia Longitudinal Monitoring Survey-Higher School of Economics (RLMS-HSE) Phase II: Monitoring the Economic and Health Situation in Russia, 1994-2013.",
+        "authors": [
+          "Kozyreva P",
+          "Kosolapov M",
+          "Popkin BM"
+        ],
+        "journal": "International journal of epidemiology",
+        "year": "2016"
+      }
+    }
+  ]
+}
